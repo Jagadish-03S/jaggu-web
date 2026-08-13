@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jagadish S | Computer Science &amp; Engineering Student</title>
+  <meta name="description"
+    content="Personal portfolio of Jagadish S, a Computer Science and Engineering student showcasing projects, technical skills, education, and certifications.">
+  <meta name="author" content="Jagadish S">
+  <meta name="keywords"
+    content="Jagadish S, Computer Science, Jain Institute of Technology Davanagere, Developer Portfolio, Web Development, Software Engineering">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jagadish S | Computer Science &amp; Engineering Student">
+  <meta property="og:description"
+    content="5th Semester CSE Student passionate about software development, web technologies, problem solving, databases, IoT, and building useful applications.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <!-- Favicon Icon (Data SVG) -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23070b14'/><text x='50' y='65' font-family='sans-serif' font-size='50' font-weight='bold' fill='%2300f2fe' text-anchor='middle'>JS</text></svg>">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- Interactive Technology & Education Route Map Canvas (Behind Everything) -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+  <div class="ambient-glow glow-3"></div>
+
+  <!-- ============================================================
+       TOP: Infinite Moving Social Media Ticker
+       ============================================================ -->
+  <div class="social-ticker-bar" id="social-ticker">
+    <div class="ticker-track" id="ticker-track">
+      <!-- Set 1 -->
+      <a href="https://github.com/Jagadish-03S/Jagadish-S.git" target="_blank" rel="noopener noreferrer" class="ticker-item" aria-label="GitHub">
+        <svg class="ticker-icon" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        <span>GitHub</span>
+        <span class="ticker-handle">@Jagadish-03S</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+      <a href="https://www.linkedin.com/in/jagadish-s-05070a36a" target="_blank" rel="noopener noreferrer" class="ticker-item" aria-label="LinkedIn">
+        <svg class="ticker-icon" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.762-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        <span>LinkedIn</span>
+        <span class="ticker-handle">Jagadish S</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+      <a href="https://www.instagram.com/jagadish03/" target="_blank" rel="noopener noreferrer" class="ticker-item ticker-instagram" aria-label="Instagram">
+        <svg class="ticker-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        <span>Instagram</span>
+        <span class="ticker-handle">@jagadish03</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+      <a href="https://x.com/JagadishS527550" target="_blank" rel="noopener noreferrer" class="ticker-item ticker-x" aria-label="X Twitter">
+        <svg class="ticker-icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X (Twitter)</span>
+        <span class="ticker-handle">@JagadishS527550</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+      <a href="mailto:sjagadish89772@gmail.com" class="ticker-item ticker-email" aria-label="Email">
+        <svg class="ticker-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>Email</span>
+        <span class="ticker-handle">sjagadish89772@gmail.com</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+      <!-- Set 2 (duplicate for seamless loop) -->
+      <a href="https://github.com/Jagadish-03S/Jagadish-S.git" target="_blank" rel="noopener noreferrer" class="ticker-item" aria-label="GitHub">
+        <svg class="ticker-icon" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        <span>GitHub</span>
+        <span class="ticker-handle">@Jagadish-03S</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+      <a href="https://www.linkedin.com/in/jagadish-s-05070a36a" target="_blank" rel="noopener noreferrer" class="ticker-item" aria-label="LinkedIn">
+        <svg class="ticker-icon" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.762-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        <span>LinkedIn</span>
+        <span class="ticker-handle">Jagadish S</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+      <a href="https://www.instagram.com/jagadish03/" target="_blank" rel="noopener noreferrer" class="ticker-item ticker-instagram" aria-label="Instagram">
+        <svg class="ticker-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        <span>Instagram</span>
+        <span class="ticker-handle">@jagadish03</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+      <a href="https://x.com/JagadishS527550" target="_blank" rel="noopener noreferrer" class="ticker-item ticker-x" aria-label="X Twitter">
+        <svg class="ticker-icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        <span>X (Twitter)</span>
+        <span class="ticker-handle">@JagadishS527550</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+      <a href="mailto:sjagadish89772@gmail.com" class="ticker-item ticker-email" aria-label="Email">
+        <svg class="ticker-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <span>Email</span>
+        <span class="ticker-handle">sjagadish89772@gmail.com</span>
+      </a>
+      <span class="ticker-divider">✦</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       Sticky Navigation Bar (with Theme Switcher)
+       ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="logo" id="nav-logo">
+        <span>Jagadish S</span>
+        <span class="logo-badge">CSE</span>
+      </a>
+
+      <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span>☰</span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#tools" class="nav-link">Tools</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Theme Switcher Pill -->
+      <div class="nav-right-controls">
+        <div class="theme-switcher-wrapper" id="theme-switcher-wrapper">
+          <button class="theme-toggle-btn" id="theme-toggle-btn" aria-label="Toggle theme" aria-haspopup="true" aria-expanded="false">
+            <span id="theme-toggle-icon">🌙</span>
+            <span id="theme-toggle-label">Dark</span>
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="theme-dropdown" id="theme-dropdown" role="menu">
+            <button class="theme-option" data-theme-val="dark" id="theme-opt-dark" role="menuitem">
+              <span>🌙</span> Dark Mode
+            </button>
+            <button class="theme-option" data-theme-val="light" id="theme-opt-light" role="menuitem">
+              <span>☀️</span> Light Mode
+            </button>
+            <button class="theme-option" data-theme-val="system" id="theme-opt-system" role="menuitem">
+              <span>💻</span> System Default
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Left Side: Intro Content -->
+        <div class="hero-content reveal">
+          <div class="hero-greeting">
+            <span>Hi, I'm Jagadish S👋</span>
+          </div>
+          <h1 class="hero-title">
+            Computer Science &amp; <br>
+            <span class="text-gradient">Engineering Student</span>
+          </h1>
+          <h2 class="hero-subtitle">Building Software, Web Applications &amp; Solutions</h2>
+
+          <p class="hero-bio">
+            5th Semester Computer Science and Engineering student passionate about software development, web
+            technologies, problem solving, databases, IoT, and building useful applications.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary" id="btn-hero-projects">
+              <span>View My Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary" id="btn-hero-contact">
+              <span>Contact Me</span>
+            </a>
+            <a href="assets/resume.pdf" download="Jagadish_S_Resume.pdf" class="btn btn-outline" id="resume-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-quick-stats">
+            <div class="stat-item">
+              <span class="stat-value">5th Sem</span>
+              <span class="stat-label">B.E. CSE Student</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">JIT</span>
+              <span class="stat-label">Davanagere</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Web &amp; IoT</span>
+              <span class="stat-label">Focus Areas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Side: Profile Photo Container -->
+        <div class="hero-visual reveal">
+          <div class="profile-card-wrapper">
+            <div class="orbit-ring"></div>
+            <div class="orbit-ring-inner"></div>
+
+            <div class="profile-img-container" id="profile-container">
+              <!-- Real Profile Image -->
+              <img src="assets/profile.png" alt="Jagadish S - Computer Science Student Profile Photo"
+                class="profile-img" id="profile-img">
+
+              <!-- Graceful Fallback Avatar when assets/profile.jpg is pending user upload -->
+              <div class="profile-fallback" id="profile-fallback" style="display: none;">
+                <div class="fallback-avatar-icon">JS</div>
+                <div class="fallback-avatar-name">Jagadish S</div>
+                <div class="fallback-avatar-tag">Computer Science Student</div>
+              </div>
+            </div>
+
+            <!-- Floating Status Badge -->
+            <div class="status-badge" id="status-badge">
+              <span class="status-dot"></span>
+              <span>Open to Opportunities</span>
+            </div>
+
+            <!-- Floating Code Decorative Badge -->
+            <div class="floating-dev-badge">
+              <span>&lt;Dev /&gt;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Overview</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Dedicated to continuous learning, software development, and modern technologies.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-text-card reveal">
+            <p class="about-p">
+              I am a 5th Semester Computer Science and Engineering student currently pursuing my Bachelor of Engineering
+              in Computer Science and Engineering at Jain Institute of Technology, Davanagere.
+            </p>
+            <p class="about-p">
+              I enjoy learning programming, web development, databases, data structures and algorithms, IoT, and
+              computer-related technologies. I am continuously improving my technical knowledge by working on projects
+              and learning new technologies.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <div class="glass-card highlight-card">
+              <div class="highlight-icon">🎓</div>
+              <div>
+                <h3 class="highlight-title">5th Semester CSE Student</h3>
+                <p class="highlight-desc">Pursuing BE in Computer Science and Engineering at Jain Institute of
+                  Technology, Davanagere.</p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card">
+              <div class="highlight-icon">💻</div>
+              <div>
+                <h3 class="highlight-title">Passionate About Technology</h3>
+                <p class="highlight-desc">Exploring software development, web applications, databases, and IoT systems.
+                </p>
+              </div>
+            </div>
+
+            <div class="glass-card highlight-card">
+              <div class="highlight-icon">🚀</div>
+              <div>
+                <h3 class="highlight-title">Project-Oriented Learner</h3>
+                <p class="highlight-desc">Building hands-on applications to solve practical problems and strengthen core
+                  knowledge.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Competencies</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Structured technical knowledge across core engineering domains.</p>
+        </div>
+
+        <div class="skills-container">
+          <!-- Programming Languages -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">⚙️</div>
+              <h3 class="category-title">Programming Languages</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><span class="chip-dot"></span>C</span>
+              <span class="skill-chip"><span class="chip-dot"></span>Python</span>
+              <span class="skill-chip"><span class="chip-dot"></span>Java</span>
+              <span class="skill-chip"><span class="chip-dot"></span>PHP</span>
+            </div>
+          </div>
+
+          <!-- Web Technologies -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">🌐</div>
+              <h3 class="category-title">Web Technologies</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><span class="chip-dot"></span>HTML</span>
+              <span class="skill-chip"><span class="chip-dot"></span>CSS</span>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">🗄️</div>
+              <h3 class="category-title">Database Management</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><span class="chip-dot"></span>SQL</span>
+              <span class="skill-chip"><span class="chip-dot"></span>DBMS</span>
+              <span class="skill-chip"><span class="chip-dot"></span>PostgreSQL</span>
+            </div>
+          </div>
+
+          <!-- Computer Science Core -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">🧠</div>
+              <h3 class="category-title">Computer Science Fundamentals</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><span class="chip-dot"></span>Data Structures &amp; Algorithms</span>
+              <span class="skill-chip"><span class="chip-dot"></span>Analysis &amp; Design of Algorithms</span>
+              <span class="skill-chip"><span class="chip-dot"></span>Digital Design &amp; Computer Org.</span>
+              <span class="skill-chip"><span class="chip-dot"></span>Microcontroller</span>
+            </div>
+          </div>
+
+          <!-- Other Technologies & Systems -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">📡</div>
+              <h3 class="category-title">Other Technologies</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><span class="chip-dot"></span>IoT (Internet of Things)</span>
+            </div>
+          </div>
+
+          <!-- Interdisciplinary Engineering Foundations -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">📐</div>
+              <h3 class="category-title">Engineering Knowledge Areas</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip"><span class="chip-dot"></span>CAED</span>
+              <span class="skill-chip"><span class="chip-dot"></span>Electronics &amp; Communication Eng.</span>
+              <span class="skill-chip"><span class="chip-dot"></span>Electrical &amp; Electronics Eng.</span>
+            </div>
+            <div class="skill-note">
+              <span>Basic foundational knowledge gained through core CSE coursework.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLS & TECHNOLOGIES SECTION -->
+    <section id="tools">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Environment</span>
+          <h2 class="section-title">Tools I Use</h2>
+          <p class="section-subtitle">Software, IDEs, and environments used for development and project execution.</p>
+        </div>
+
+        <div class="tools-grid">
+          <!-- GitHub -->
+          <div class="glass-card tool-card reveal">
+            <div class="tool-icon-wrapper">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+            </div>
+            <span class="tool-name">GitHub</span>
+          </div>
+
+          <!-- Microsoft -->
+          <div class="glass-card tool-card reveal">
+            <div class="tool-icon-wrapper">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M11.4 24H0V12.6h11.4V24zM24 24H12.6V12.6H24V24zM11.4 11.4H0V0h11.4v11.4zM24 11.4H12.6V0H24v11.4z" />
+              </svg>
+            </div>
+            <span class="tool-name">Microsoft</span>
+          </div>
+
+          <!-- Visual Studio -->
+          <div class="glass-card tool-card reveal">
+            <div class="tool-icon-wrapper">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.41 23.986l6.23-3.115c.22-.11.36-.33.36-.58V3.708c0-.25-.14-.47-.36-.58l-6.23-3.115c-.27-.135-.59-.09-.815.11L.36 14.86c-.22.18-.36.45-.36.73s.14.55.36.73l16.235 14.735c.12.11.275.165.43.165.13 0 .26-.035.385-.104zM18 5.676l3.5 1.75v9.148L18 18.324V5.676zm-2 1.455v9.738L4.65 15.6 16 7.131z" />
+              </svg>
+            </div>
+            <span class="tool-name">Visual Studio</span>
+          </div>
+
+          <!-- XAMPP -->
+          <div class="glass-card tool-card reveal">
+            <div class="tool-icon-wrapper">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="18" rx="4" />
+                <path d="M7 8l10 8M17 8l-10 8" />
+              </svg>
+            </div>
+            <span class="tool-name">XAMPP</span>
+          </div>
+
+          <!-- PostgreSQL -->
+          <div class="glass-card tool-card reveal">
+            <div class="tool-icon-wrapper">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.373 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.6.11.819-.26.819-.578 0-.284-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.386-1.332-1.755-1.332-1.755-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222 0 1.606-.015 2.898-.015 3.293 0 .322.216.694.825.576C20.565 21.796 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+              </svg>
+            </div>
+            <span class="tool-name">PostgreSQL</span>
+          </div>
+
+          <!-- Antigravity IDE -->
+          <div class="glass-card tool-card reveal">
+            <div class="tool-icon-wrapper">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                <polyline points="2 17 12 22 22 17" />
+                <polyline points="2 12 12 17 22 12" />
+              </svg>
+            </div>
+            <span class="tool-name">Antigravity IDE</span>
+          </div>
+
+          <!-- Jupyter Notebook -->
+          <div class="glass-card tool-card reveal">
+            <div class="tool-icon-wrapper">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M7.18 1.83a5.55 5.55 0 0 0-3.92 1.62A5.54 5.54 0 0 0 1.63 7.37a5.54 5.54 0 0 0 1.63 3.92A5.55 5.55 0 0 0 7.18 12.9a5.54 5.54 0 0 0 3.92-1.63 5.54 5.54 0 0 0 1.63-3.92 5.54 5.54 0 0 0-1.63-3.92A5.55 5.55 0 0 0 7.18 1.83zm9.64 9.27a5.55 5.55 0 0 0-3.92 1.63 5.54 5.54 0 0 0-1.63 3.92 5.54 5.54 0 0 0 1.63 3.92 5.55 5.55 0 0 0 3.92 1.63 5.54 5.54 0 0 0 3.92-1.63 5.54 5.54 0 0 0 1.63-3.92 5.54 5.54 0 0 0-1.63-3.92 5.55 5.55 0 0 0-3.92-1.63z" />
+              </svg>
+            </div>
+            <span class="tool-name">Jupyter Notebook</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">My Projects</h2>
+          <p class="section-subtitle">Practical applications developed during coursework and self-directed learning.</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- PROJECT 1: CampusHub -->
+          <div class="glass-card project-card reveal">
+            <div class="project-header">
+              <div class="project-illustration-bg"></div>
+              <div class="project-featured-tag">Featured Project</div>
+              <div class="project-icon-badge">🏛️</div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">CampusHub</h3>
+              <p class="project-desc">
+                CampusHub is a college ERP web page and application designed around college-related management and
+                services.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag-pill">Web Application</span>
+                <span class="tag-pill">College ERP</span>
+                <span class="tag-pill">Management System</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Jagadish-03S" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm">
+                  <span>View Project</span>
+                </a>
+                <a href="https://github.com/Jagadish-03S/Jagadish-S.git" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROJECT 2: Foodie -->
+          <div class="glass-card project-card reveal">
+            <div class="project-header">
+              <div class="project-illustration-bg"></div>
+              <div class="project-icon-badge">🍔</div>
+            </div>
+
+            <div class="project-body">
+              <h3 class="project-title">Foodie</h3>
+              <p class="project-desc">
+                Foodie is a food delivery application designed to connect users with restaurants and simplify food
+                ordering.
+              </p>
+
+              <div class="project-tags">
+                <span class="tag-pill">Food Delivery</span>
+                <span class="tag-pill">App Project</span>
+                <span class="tag-pill">UI / Ordering</span>
+              </div>
+
+              <div class="project-actions">
+                <a href="https://github.com/Jagadish-03S" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm">
+                  <span>View Project</span>
+                </a>
+                <a href="https://github.com/Jagadish-03S/Jagadish-S.git" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-outline btn-sm">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">Educational journey and academic qualifications.</p>
+        </div>
+
+        <div class="education-timeline">
+          <!-- Bachelor of Engineering -->
+          <div class="timeline-item reveal">
+            <div class="timeline-node"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <h3 class="degree-title">Bachelor of Engineering — Computer Science &amp; Engineering</h3>
+                <span class="degree-status">5th Semester (Pursuing)</span>
+              </div>
+              <div class="institution-name">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                <span>Jain Institute of Technology, Davanagere</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- PUC -->
+          <div class="timeline-item reveal">
+            <div class="timeline-node"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <h3 class="degree-title">Pre-University Course (PUC)</h3>
+                <span class="degree-status"
+                  style="border-color: rgba(157, 78, 221, 0.4); color: #d8b4fe; background: rgba(157, 78, 221, 0.1);">Completed
+                  2024</span>
+              </div>
+              <div class="institution-name">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                <span>Vidyanidhi Pre-University College, Tumakuru</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SSLC -->
+          <div class="timeline-item reveal">
+            <div class="timeline-node"></div>
+            <div class="glass-card timeline-card">
+              <div class="timeline-header">
+                <h3 class="degree-title">SSLC (Class 10)</h3>
+                <span class="degree-status"
+                  style="border-color: rgba(59, 130, 246, 0.4); color: #93c5fd; background: rgba(59, 130, 246, 0.1);">Completed
+                  2022</span>
+              </div>
+              <div class="institution-name">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                  <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                </svg>
+                <span>SMT. Indira Gandhi Residential School, Venkatapura</span>
+              </div>
+              <div class="institution-location">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span>Venkatapura, Pavagada, Tumakuru/Madhugiri, Karnataka</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS & LEARNING SECTION -->
+    <section id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Upskilling</span>
+          <h2 class="section-title">Certifications &amp; Learning</h2>
+          <p class="section-subtitle">Verified platform learning and core technical subject areas.</p>
+        </div>
+
+        <div class="cert-grid">
+          <!-- Infosys Springboard - Linux -->
+          <div class="glass-card cert-card reveal">
+            <div class="cert-icon-badge">🐧</div>
+            <div>
+              <h3 class="cert-title">Infosys Springboard — Linux</h3>
+              <p class="cert-provider">Infosys Springboard</p>
+              <span class="cert-status">Completed Coursework</span>
+            </div>
+          </div>
+
+          <!-- Infosys Springboard - DSA -->
+          <div class="glass-card cert-card reveal">
+            <div class="cert-icon-badge">⚡</div>
+            <div>
+              <h3 class="cert-title">Infosys Springboard — Data Structures and Algorithms</h3>
+              <p class="cert-provider">Infosys Springboard</p>
+              <span class="cert-status">Completed Coursework</span>
+            </div>
+          </div>
+
+          <!-- MongoDB -->
+          <div class="glass-card cert-card reveal">
+            <div class="cert-icon-badge">🍃</div>
+            <div>
+              <h3 class="cert-title">MongoDB Learning</h3>
+              <p class="cert-provider">MongoDB Certification / Learning</p>
+              <span class="cert-status">NoSQL Database Concepts</span>
+            </div>
+          </div>
+
+          <!-- Digital Design & Computer Org -->
+          <div class="glass-card cert-card reveal">
+            <div class="cert-icon-badge">💻</div>
+            <div>
+              <h3 class="cert-title">Digital Design &amp; Computer Organization</h3>
+              <p class="cert-provider">Academic Core Area</p>
+              <span class="cert-status">Computer Architecture &amp; Logic</span>
+            </div>
+          </div>
+
+          <!-- Microcontroller -->
+          <div class="glass-card cert-card reveal">
+            <div class="cert-icon-badge">🔌</div>
+            <div>
+              <h3 class="cert-title">Microcontroller &amp; Embedded Systems</h3>
+              <p class="cert-provider">Academic Core Area</p>
+              <span class="cert-status">Hardware &amp; Interfacing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONNECT WITH ME (SOCIAL LINKS) SECTION -->
+    <section id="socials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Profiles</span>
+          <h2 class="section-title">Connect With Me</h2>
+          <p class="section-subtitle">Find me across developer platforms and professional networks.</p>
+        </div>
+
+        <div class="socials-grid">
+          <!-- GitHub -->
+          <a href="https://github.com/Jagadish-03S/Jagadish-S.git" target="_blank" rel="noopener noreferrer"
+            class="glass-card social-card reveal">
+            <div class="social-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">GitHub</span>
+              <span class="social-handle">@Jagadish-03S</span>
+            </div>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/jagadish-s-05070a36a" target="_blank" rel="noopener noreferrer"
+            class="glass-card social-card reveal">
+            <div class="social-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.762-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">LinkedIn</span>
+              <span class="social-handle">Jagadish S</span>
+            </div>
+          </a>
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/jagadish03/" target="_blank" rel="noopener noreferrer"
+            class="glass-card social-card reveal">
+            <div class="social-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">Instagram</span>
+              <span class="social-handle">@jagadish03</span>
+            </div>
+          </a>
+
+          <!-- X / Twitter -->
+          <a href="https://x.com/JagadishS527550" target="_blank" rel="noopener noreferrer"
+            class="glass-card social-card reveal">
+            <div class="social-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </div>
+            <div class="social-info">
+              <span class="social-name">X (Twitter)</span>
+              <span class="social-handle">@JagadishS527550</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">Have a project idea, internship opportunity, or just want to connect? Feel free to
+            reach out.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left: Contact Details -->
+          <div class="glass-card contact-info-card reveal">
+            <div class="contact-detail-item">
+              <div class="detail-icon">✉️</div>
+              <div>
+                <span class="detail-label">Email Address</span>
+                <a href="mailto:sjagadish89772@gmail.com" class="detail-value">sjagadish89772@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="detail-icon">📞</div>
+              <div>
+                <span class="detail-label">Phone Number</span>
+                <a href="tel:9148858149" class="detail-value">+91 9148858149</a>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="detail-icon">📍</div>
+              <div>
+                <span class="detail-label">Location</span>
+                <span class="detail-value">Davanagere / Tumakuru, Karnataka, India</span>
+              </div>
+            </div>
+
+            <div class="contact-detail-item">
+              <div class="detail-icon">🎓</div>
+              <div>
+                <span class="detail-label">Institution</span>
+                <span class="detail-value">Jain Institute of Technology, Davanagere</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="glass-card contact-form-card reveal">
+            <form id="contact-form">
+              <div class="form-group">
+                <label for="form-name" class="form-label">Your Name</label>
+                <input type="text" id="form-name" class="form-input" placeholder="e.g. Rahul Sharma" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email" class="form-label">Your Email</label>
+                <input type="email" id="form-email" class="form-input" placeholder="e.g. rahul@example.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject" class="form-label">Subject</label>
+                <input type="text" id="form-subject" class="form-input"
+                  placeholder="e.g. Internship Opportunity / Project Collaboration">
+              </div>
+
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message</label>
+                <textarea id="form-message" class="form-textarea" placeholder="Write your message here..."
+                  required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13" />
+                  <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                </svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-logo">
+        <span>Jagadish S</span>
+      </div>
+      <p style="color: var(--text-sub); font-size: 0.95rem;">Computer Science &amp; Engineering Student</p>
+
+      <div class="footer-socials">
+        <a href="https://github.com/Jagadish-03S/Jagadish-S.git" target="_blank" rel="noopener noreferrer"
+          class="footer-social-link" aria-label="GitHub">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+          </svg>
+        </a>
+        <a href="https://www.linkedin.com/in/jagadish-s-05070a36a" target="_blank" rel="noopener noreferrer"
+          class="footer-social-link" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.762-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/jagadish03/" target="_blank" rel="noopener noreferrer"
+          class="footer-social-link" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+          </svg>
+        </a>
+        <a href="https://x.com/JagadishS527550" target="_blank" rel="noopener noreferrer" class="footer-social-link"
+          aria-label="X Twitter">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+          </svg>
+        </a>
+      </div>
+
+      <p class="footer-copyright">© 2026 Jagadish S. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+
+</html>
