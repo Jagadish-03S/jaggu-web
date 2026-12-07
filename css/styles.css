@@ -1704,3 +1704,86 @@ body {
     justify-content: center;
   }
 }
+
+
+/* ==========================================================================
+   SPOTIFY PLAYER & PDF PHOTO SLIDESHOW
+   ========================================================================== */
+
+.spotify-player-card {
+  padding: 1.75rem;
+  background: radial-gradient(circle at top left, rgba(29, 185, 84, 0.14), rgba(5, 8, 17, 0.92));
+  border-color: rgba(29, 185, 84, 0.3);
+}
+
+.spotify-player-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.spotify-url-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.spotify-url-bar input {
+  flex: 1;
+  min-width: 220px;
+  padding: 0.65rem 0.95rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: rgba(5, 8, 17, 0.8);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+}
+
+.spotify-url-bar input:focus {
+  outline: none;
+  border-color: #1db954;
+}
+
+.slideshow-card {
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.slideshow-stage {
+  position: relative;
+  min-height: 360px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #050811;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+#pdf-slideshow-canvas {
+  max-width: 100%;
+  max-height: 620px;
+  height: auto;
+  display: block;
+}
+
+.slideshow-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.slide-counter {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--accent-cyan);
+  min-width: 64px;
+}

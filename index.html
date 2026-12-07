@@ -381,74 +381,71 @@
       </div>
     </section>
 
-    <!-- 11B. MY MUSIC WORLD (SPOTIFY) -->
+    <!-- 11B. MY MUSIC WORLD (SPOTIFY PLAYER) -->
     <section id="music-world" class="section spotify-section">
       <div class="container">
         <div class="section-header">
           <span class="section-kicker" style="color: #1db954;">MY MUSIC WORLD // SPOTIFY</span>
           <h2 class="section-title">My Music World</h2>
-          <p class="section-subtitle">Code, focus, and rhythm — connected to my official Spotify profile.</p>
+          <p class="section-subtitle">Play tracks and playlists directly from Spotify inside my portfolio.</p>
         </div>
 
-        <div class="spotify-hub glass-card">
-          <div class="spotify-visual-col">
-            <div class="vinyl-record" aria-hidden="true">
-              <div class="vinyl-grooves"></div>
-              <div class="vinyl-label">JS</div>
+        <div class="spotify-player-card glass-card">
+          <div class="spotify-player-top">
+            <div>
+              <div class="spotify-badge">Interactive Spotify Player</div>
+              <h3>Jagadish S • Spotify</h3>
             </div>
-            <div class="sound-wave" aria-hidden="true">
-              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            <div class="spotify-actions">
+              <a href="https://open.spotify.com/user/31fq4ml4pv7vy3s5dpokexb76sji" target="_blank" rel="noopener noreferrer" class="btn btn-spotify btn-sm">Follow on Spotify ↗</a>
             </div>
           </div>
 
-          <div class="spotify-info-col">
-            <div class="spotify-badge">Official Spotify Profile</div>
-            <h3>Jagadish S on Spotify</h3>
-            <p class="spotify-desc">Explore my public playlists, saved tracks, and listening world directly on Spotify. Live listening history and top tracks require authorized Spotify OAuth when connected via a backend.</p>
-            <div class="spotify-actions">
-              <a href="https://open.spotify.com/user/31fq4ml4pv7vy3s5dpokexb76sji" target="_blank" rel="noopener noreferrer" class="btn btn-spotify">Follow on Spotify ↗</a>
-              <a href="https://open.spotify.com/user/31fq4ml4pv7vy3s5dpokexb76sji" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Open Spotify Profile ↗</a>
-            </div>
+          <div class="spotify-url-bar">
+            <input type="url" id="spotify-embed-input" placeholder="Paste any Spotify track, album, or playlist URL to play..." aria-label="Spotify URL" />
+            <button type="button" id="spotify-load-btn" class="btn btn-spotify btn-sm">Load &amp; Play</button>
+          </div>
+
+          <div class="spotify-embed-wrap">
+            <iframe
+              id="spotify-embed-frame"
+              style="border-radius: 12px;"
+              src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator&theme=0"
+              width="100%"
+              height="352"
+              frameborder="0"
+              allowfullscreen=""
+              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+              loading="lazy"
+              title="Spotify Web Player"
+            ></iframe>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 11C. BEYOND THE CODE (PHOTOGRAPHY GALLERY) -->
+    <!-- 11C. BEYOND THE CODE (PDF PHOTO SLIDESHOW) -->
     <section id="beyond-the-code" class="section">
       <div class="container">
         <div class="section-header">
-          <span class="section-kicker">BEYOND THE CODE // PHOTOGRAPHY</span>
-          <h2 class="section-title">Beyond the Code</h2>
-          <p class="section-subtitle">Moments, lifestyle, and memories captured outside the terminal.</p>
+          <span class="section-kicker">BEYOND THE CODE // SLIDESHOW</span>
+          <h2 class="section-title">Photo Slideshow</h2>
+          <p class="section-subtitle">Moments and memories from my personal photo collection.</p>
         </div>
 
-        <!-- 1. Interactive 3D Photography Exhibition -->
-        <div class="gallery-3d-exhibition" id="gallery-3d-exhibition"></div>
+        <div class="slideshow-card glass-card">
+          <div class="slideshow-stage">
+            <canvas id="pdf-slideshow-canvas" aria-label="Photo slideshow"></canvas>
+            <div id="slideshow-loading" class="gh-loading">Loading slideshow...</div>
+          </div>
 
-        <!-- 2. Premium Masonry Photography Gallery -->
-        <div class="gallery-controls">
-          <h3 class="subsection-title" style="margin-bottom: 0;">Photography Gallery</h3>
-          <button type="button" id="toggle-gallery-admin" class="btn btn-outline btn-sm">+ Add Photograph</button>
+          <div class="slideshow-controls">
+            <button type="button" id="slide-prev" class="btn btn-outline btn-sm">← Previous</button>
+            <span id="slide-counter" class="slide-counter">1 / 1</span>
+            <button type="button" id="slide-autoplay" class="btn btn-secondary btn-sm">Pause Auto</button>
+            <button type="button" id="slide-next" class="btn btn-outline btn-sm">Next →</button>
+          </div>
         </div>
-
-        <form id="gallery-admin-form" class="gallery-admin-form glass-card" hidden>
-          <h4>Add Photograph to Gallery</h4>
-          <div class="admin-form-grid">
-            <input type="text" id="gal-title" placeholder="Title (e.g. Rainy Day Memories)" required />
-            <input type="text" id="gal-category" placeholder="Category (e.g. Lifestyle &amp; Moments)" required />
-            <input type="text" id="gal-quote" placeholder="Unique Quote" required />
-            <input type="text" id="gal-date" placeholder="Date (e.g. 2026)" />
-          </div>
-          <textarea id="gal-desc" rows="2" placeholder="Description..."></textarea>
-          <div class="admin-form-footer">
-            <input type="file" id="gal-file" accept="image/*" required />
-            <label class="checkbox-label"><input type="checkbox" id="gal-featured" checked /> Featured</label>
-            <button type="submit" class="btn btn-primary btn-sm">Save Photo</button>
-          </div>
-        </form>
-
-        <div class="gallery-masonry" id="gallery-masonry"></div>
       </div>
     </section>
 
@@ -586,6 +583,7 @@
 
   <!-- Scripts -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="js/data.js" defer></script>
