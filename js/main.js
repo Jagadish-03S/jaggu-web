@@ -271,7 +271,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // ============================================================
   const hackathonsGrid = document.getElementById("hackathons-grid");
   if (hackathonsGrid) {
-    const cardsHTML = data.hackathons.map((h) => `
+    hackathonsGrid.innerHTML = data.hackathons.map((h) => `
       <article class="hackathon-card glass-card">
         <div class="hackathon-meta">
           <span class="hackathon-badge">${h.badge}</span>
@@ -282,8 +282,6 @@ document.addEventListener("DOMContentLoaded", () => {
         <p>${h.description}</p>
       </article>
     `).join("");
-    hackathonsGrid.className = "marquee-wrapper";
-    hackathonsGrid.innerHTML = `<div class="marquee-track">${cardsHTML}${cardsHTML}</div>`;
   }
 
   const researchGrid = document.getElementById("research-grid");
@@ -345,7 +343,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const certsGrid = document.getElementById("certs-grid");
   if (certsGrid) {
-    const certsHTML = data.certifications.map((c, idx) => `
+    certsGrid.innerHTML = data.certifications.map((c, idx) => `
       <article class="cert-card glass-card">
         ${c.image ? `
           <div class="cert-thumb-wrap" data-cert-idx="${idx}" role="button" tabindex="0" aria-label="View ${c.title}">
@@ -358,8 +356,6 @@ document.addEventListener("DOMContentLoaded", () => {
         <p style="color: var(--text-secondary); font-size: 0.9rem;">${c.description}</p>
       </article>
     `).join("");
-    certsGrid.className = "marquee-wrapper";
-    certsGrid.innerHTML = `<div class="marquee-track">${certsHTML}${certsHTML}</div>`;
 
     certsGrid.addEventListener("click", (e) => {
       const thumb = e.target.closest("[data-cert-idx]");

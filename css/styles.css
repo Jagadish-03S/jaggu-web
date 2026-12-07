@@ -39,13 +39,6 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 84px;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-}
-
-html::-webkit-scrollbar,
-body::-webkit-scrollbar {
-  display: none;
 }
 
 body {
@@ -823,53 +816,6 @@ body {
   gap: 0.65rem;
   padding-top: 0.75rem;
   border-top: 1px solid var(--border-subtle);
-}
-
-/* Continuous Sliding Marquee for Hackathons & Certificates */
-.marquee-wrapper {
-  overflow: hidden;
-  width: 100%;
-  mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
-  -webkit-mask-image: linear-gradient(to right, transparent, black 6%, black 94%, transparent);
-}
-
-.marquee-track {
-  display: flex;
-  gap: 1.5rem;
-  width: max-content;
-  animation: marqueeScroll 38s linear infinite;
-}
-
-.marquee-wrapper:hover .marquee-track {
-  animation-play-state: paused;
-}
-
-.marquee-track > * {
-  width: 330px;
-  flex-shrink: 0;
-  transform: perspective(900px) rotateY(-4deg);
-  transition: transform 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
-}
-
-.marquee-track > *:hover {
-  transform: perspective(900px) rotateY(0deg) translateY(-6px) scale(1.03);
-}
-
-@keyframes marqueeScroll {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-/* Scroll Reveal Motion */
-.reveal-on-scroll {
-  opacity: 0;
-  transform: translateY(32px);
-  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
-
-.reveal-on-scroll.is-visible {
-  opacity: 1;
-  transform: translateY(0);
 }
 
 /* Hackathons & Research */
