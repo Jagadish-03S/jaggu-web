@@ -70,7 +70,7 @@
       uScroll: { value: 0 }
     };
 
-    const planeGeo = new THREE.PlaneGeometry(60, 40, 1, 1);
+    const planeGeo = new THREE.PlaneGeometry(240, 140, 1, 1);
     const planeMat = new THREE.ShaderMaterial({
       vertexShader,
       fragmentShader,
