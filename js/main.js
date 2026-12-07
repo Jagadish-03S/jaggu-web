@@ -381,6 +381,112 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // ============================================================
+  // 4. BEYOND THE CODE - GALLERY & QUOTE SYSTEM
+  // ============================================================
+  const GALLERY_STORAGE_KEY = "jagadish_custom_gallery";
+  const gallery3dEl = document.getElementById("gallery-3d-exhibition");
+  const galleryMasonryEl = document.getElementById("gallery-masonry");
+  const toggleAdminBtn = document.getElementById("toggle-gallery-admin");
+  const adminForm = document.getElementById("gallery-admin-form");
+
+  function getGalleryItems() {
+    const base = Array.isArray(data.gallery) ? data.gallery : [];
+    try {
+      const saved = JSON.parse(localStorage.getItem(GALLERY_STORAGE_KEY) || "[]");
+      return Array.isArray(saved) ? [...base, ...saved] : base;
+    } catch {
+      return base;
+    }
+  }
+
+  function createGalleryCardHTML(item, idx, isMasonry) {
+    return `
+      <article class="metallic-frame-card ${isMasonry ? "masonry-item" : ""}" data-gallery-idx="${idx}" role="button" tabindex="0" aria-label="Preview ${item.title}">
+        <div class="gallery-photo-wrap">
+          <img src="${item.image}" alt="${item.title}" loading="lazy" />
+        </div>
+        <div class="gallery-quote-box">
+          <p class="gallery-quote">"${item.quote}"</p>
+          <div class="gallery-meta-row">
+            <strong>${item.title}</strong>
+            <span>${item.category}</span>
+          </div>
+        </div>
+      </article>
+    `;
+  }
+
+  function renderGallery() {
+    const items = getGalleryItems();
+    if (gallery3dEl) {
+      const featured = items.filter((i) => i.featured !== false);
+      gallery3dEl.innerHTML = featured.map((item, idx) => createGalleryCardHTML(item, idx, false)).join("");
+    }
+    if (galleryMasonryEl) {
+      galleryMasonryEl.innerHTML = items.map((item, idx) => createGalleryCardHTML(item, idx, true)).join("");
+    }
+  }
+
+  document.addEventListener("click", (e) => {
+    const card = e.target.closest("[data-gallery-idx]");
+    if (!card || !modal || !modalBody) return;
+    const items = getGalleryItems();
+    const item = items[Number(card.dataset.galleryIdx)];
+    if (!item) return;
+
+    modalBody.innerHTML = `
+      <span class="project-category">${item.category}${item.date ? ` • ${item.date}` : ""}</span>
+      <h2 id="modal-title" style="margin: 0.35rem 0 0.75rem; font-family: var(--font-display);">${item.title}</h2>
+      <img src="${item.image}" alt="${item.title}" style="width: 100%; border-radius: 10px; margin: 0.5rem 0 1rem;" />
+      <blockquote style="font-style: italic; color: var(--accent-cyan); font-size: 1.05rem; margin-bottom: 0.75rem;">"${item.quote}"</blockquote>
+      ${item.description ? `<p style="color: var(--text-secondary);">${item.description}</p>` : ""}
+      ${item.tags && item.tags.length ? `<div class="tech-tags">${item.tags.map((t) => `<span class="tech-tag">${t}</span>`).join("")}</div>` : ""}
+    `;
+    modal.hidden = false;
+    document.body.style.overflow = "hidden";
+  });
+
+  if (toggleAdminBtn && adminForm) {
+    toggleAdminBtn.addEventListener("click", () => {
+      adminForm.hidden = !adminForm.hidden;
+    });
+
+    adminForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const fileInput = document.getElementById("gal-file");
+      const file = fileInput && fileInput.files && fileInput.files[0];
+      if (!file) return;
+
+      const reader = new FileReader();
+      reader.onload = () => {
+        const newItem = {
+          id: `custom-${Date.now()}`,
+          title: document.getElementById("gal-title").value.trim(),
+          category: document.getElementById("gal-category").value.trim(),
+          quote: document.getElementById("gal-quote").value.trim(),
+          description: document.getElementById("gal-desc").value.trim(),
+          date: document.getElementById("gal-date").value.trim() || String(new Date().getFullYear()),
+          featured: document.getElementById("gal-featured").checked,
+          image: reader.result
+        };
+        try {
+          const existing = JSON.parse(localStorage.getItem(GALLERY_STORAGE_KEY) || "[]");
+          existing.push(newItem);
+          localStorage.setItem(GALLERY_STORAGE_KEY, JSON.stringify(existing));
+        } catch {
+          // Ignore storage quota errors
+        }
+        adminForm.reset();
+        adminForm.hidden = true;
+        renderGallery();
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+
+  renderGallery();
+
   // Contact Form (validated, opens user's email client with prefilled subject & body)
   const contactForm = document.getElementById("contact-form");
   const contactStatus = document.getElementById("contact-form-status");

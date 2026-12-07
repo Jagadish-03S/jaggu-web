@@ -381,6 +381,77 @@
       </div>
     </section>
 
+    <!-- 11B. MY MUSIC WORLD (SPOTIFY) -->
+    <section id="music-world" class="section spotify-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" style="color: #1db954;">MY MUSIC WORLD // SPOTIFY</span>
+          <h2 class="section-title">My Music World</h2>
+          <p class="section-subtitle">Code, focus, and rhythm — connected to my official Spotify profile.</p>
+        </div>
+
+        <div class="spotify-hub glass-card">
+          <div class="spotify-visual-col">
+            <div class="vinyl-record" aria-hidden="true">
+              <div class="vinyl-grooves"></div>
+              <div class="vinyl-label">JS</div>
+            </div>
+            <div class="sound-wave" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="spotify-info-col">
+            <div class="spotify-badge">Official Spotify Profile</div>
+            <h3>Jagadish S on Spotify</h3>
+            <p class="spotify-desc">Explore my public playlists, saved tracks, and listening world directly on Spotify. Live listening history and top tracks require authorized Spotify OAuth when connected via a backend.</p>
+            <div class="spotify-actions">
+              <a href="https://open.spotify.com/user/31fq4ml4pv7vy3s5dpokexb76sji" target="_blank" rel="noopener noreferrer" class="btn btn-spotify">Follow on Spotify ↗</a>
+              <a href="https://open.spotify.com/user/31fq4ml4pv7vy3s5dpokexb76sji" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Open Spotify Profile ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11C. BEYOND THE CODE (PHOTOGRAPHY GALLERY) -->
+    <section id="beyond-the-code" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">BEYOND THE CODE // PHOTOGRAPHY</span>
+          <h2 class="section-title">Beyond the Code</h2>
+          <p class="section-subtitle">Moments, lifestyle, and memories captured outside the terminal.</p>
+        </div>
+
+        <!-- 1. Interactive 3D Photography Exhibition -->
+        <div class="gallery-3d-exhibition" id="gallery-3d-exhibition"></div>
+
+        <!-- 2. Premium Masonry Photography Gallery -->
+        <div class="gallery-controls">
+          <h3 class="subsection-title" style="margin-bottom: 0;">Photography Gallery</h3>
+          <button type="button" id="toggle-gallery-admin" class="btn btn-outline btn-sm">+ Add Photograph</button>
+        </div>
+
+        <form id="gallery-admin-form" class="gallery-admin-form glass-card" hidden>
+          <h4>Add Photograph to Gallery</h4>
+          <div class="admin-form-grid">
+            <input type="text" id="gal-title" placeholder="Title (e.g. Rainy Day Memories)" required />
+            <input type="text" id="gal-category" placeholder="Category (e.g. Lifestyle &amp; Moments)" required />
+            <input type="text" id="gal-quote" placeholder="Unique Quote" required />
+            <input type="text" id="gal-date" placeholder="Date (e.g. 2026)" />
+          </div>
+          <textarea id="gal-desc" rows="2" placeholder="Description..."></textarea>
+          <div class="admin-form-footer">
+            <input type="file" id="gal-file" accept="image/*" required />
+            <label class="checkbox-label"><input type="checkbox" id="gal-featured" checked /> Featured</label>
+            <button type="submit" class="btn btn-primary btn-sm">Save Photo</button>
+          </div>
+        </form>
+
+        <div class="gallery-masonry" id="gallery-masonry"></div>
+      </div>
+    </section>
+
     <!-- 12. RESUME -->
     <section id="resume" class="section">
       <div class="container">
