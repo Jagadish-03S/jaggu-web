@@ -630,25 +630,5 @@ window.PORTFOLIO_DATA = {
       image: "assets/certificates/bts-2026-badge.jpg",
       description: "Official Business Visitor Attendee Badge for Bengaluru Tech Summit 2026."
     }
-  ],
-
-  spotify: {
-    profileUrl: "https://open.spotify.com/user/31fq4ml4pv7vy3s5dpokexb76sji",
-    userId: "31fq4ml4pv7vy3s5dpokexb76sji",
-    displayName: "Jagadish S"
-  },
-
-  gallery: [
-    {
-      id: "rain-memories-01",
-      title: "Rainy Day Memories",
-      category: "Lifestyle & Moments",
-      image: "public/gallery/lifestyle/rain-memories-01.jpg",
-      quote: "Let the rain fall; I'm busy making memories.",
-      description: "A memorable outdoor moment surrounded by falling water, greenery and people. A carefree moment captured in a cinematic atmosphere.",
-      tags: ["Rainy day", "Lifestyle", "Memories", "Portrait", "Outdoor moments"],
-      date: "2026",
-      featured: true
-    }
   ]
 };

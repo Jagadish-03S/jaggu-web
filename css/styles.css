@@ -1787,3 +1787,23 @@ body {
   color: var(--accent-cyan);
   min-width: 64px;
 }
+
+
+/* Hero Photo Frame */
+.hero-photo-frame {
+  width: 100%;
+  max-width: 400px;
+  padding: 0.65rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid rgba(56, 189, 248, 0.38);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55), 0 0 36px rgba(56, 189, 248, 0.16);
+}
+
+.hero-photo-img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: var(--radius-md);
+  display: block;
+}

@@ -129,12 +129,8 @@
         </div>
 
         <div class="hero-visual">
-          <div id="hero-3d-canvas" class="hero-3d-canvas" aria-hidden="true">
-            <!-- Mobile / Reduced-Motion Fallback -->
-            <div class="hero-fallback-orb">
-              <div class="orb-ring"></div>
-              <div class="orb-core">JS</div>
-            </div>
+          <div class="hero-photo-frame glass-card">
+            <img src="assets/hero-coding.jpg" alt="Jagadish S coding at a hackathon" class="hero-photo-img" />
           </div>
           <span class="float-symbol sym-1" aria-hidden="true">&lt;/&gt;</span>
           <span class="float-symbol sym-2" aria-hidden="true">{ }</span>
@@ -381,74 +377,6 @@
       </div>
     </section>
 
-    <!-- 11B. MY MUSIC WORLD (SPOTIFY PLAYER) -->
-    <section id="music-world" class="section spotify-section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker" style="color: #1db954;">MY MUSIC WORLD // SPOTIFY</span>
-          <h2 class="section-title">My Music World</h2>
-          <p class="section-subtitle">Play tracks and playlists directly from Spotify inside my portfolio.</p>
-        </div>
-
-        <div class="spotify-player-card glass-card">
-          <div class="spotify-player-top">
-            <div>
-              <div class="spotify-badge">Interactive Spotify Player</div>
-              <h3>Jagadish S • Spotify</h3>
-            </div>
-            <div class="spotify-actions">
-              <a href="https://open.spotify.com/user/31fq4ml4pv7vy3s5dpokexb76sji" target="_blank" rel="noopener noreferrer" class="btn btn-spotify btn-sm">Follow on Spotify ↗</a>
-            </div>
-          </div>
-
-          <div class="spotify-url-bar">
-            <input type="url" id="spotify-embed-input" placeholder="Paste any Spotify track, album, or playlist URL to play..." aria-label="Spotify URL" />
-            <button type="button" id="spotify-load-btn" class="btn btn-spotify btn-sm">Load &amp; Play</button>
-          </div>
-
-          <div class="spotify-embed-wrap">
-            <iframe
-              id="spotify-embed-frame"
-              style="border-radius: 12px;"
-              src="https://open.spotify.com/embed/playlist/37i9dQZF1DXcBWIGoYBM5M?utm_source=generator&theme=0"
-              width="100%"
-              height="352"
-              frameborder="0"
-              allowfullscreen=""
-              allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"
-              title="Spotify Web Player"
-            ></iframe>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 11C. BEYOND THE CODE (PDF PHOTO SLIDESHOW) -->
-    <section id="beyond-the-code" class="section">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">BEYOND THE CODE // SLIDESHOW</span>
-          <h2 class="section-title">Photo Slideshow</h2>
-          <p class="section-subtitle">Moments and memories from my personal photo collection.</p>
-        </div>
-
-        <div class="slideshow-card glass-card">
-          <div class="slideshow-stage">
-            <canvas id="pdf-slideshow-canvas" aria-label="Photo slideshow"></canvas>
-            <div id="slideshow-loading" class="gh-loading">Loading slideshow...</div>
-          </div>
-
-          <div class="slideshow-controls">
-            <button type="button" id="slide-prev" class="btn btn-outline btn-sm">← Previous</button>
-            <span id="slide-counter" class="slide-counter">1 / 1</span>
-            <button type="button" id="slide-autoplay" class="btn btn-secondary btn-sm">Pause Auto</button>
-            <button type="button" id="slide-next" class="btn btn-outline btn-sm">Next →</button>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- 12. RESUME -->
     <section id="resume" class="section">
       <div class="container">
@@ -583,7 +511,6 @@
 
   <!-- Scripts -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="js/data.js" defer></script>
