@@ -343,14 +343,34 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const certsGrid = document.getElementById("certs-grid");
   if (certsGrid) {
-    certsGrid.innerHTML = data.certifications.map((c) => `
+    certsGrid.innerHTML = data.certifications.map((c, idx) => `
       <article class="cert-card glass-card">
+        ${c.image ? `
+          <div class="cert-thumb-wrap" data-cert-idx="${idx}" role="button" tabindex="0" aria-label="View ${c.title}">
+            <img src="${c.image}" alt="${c.title}" class="cert-thumb" loading="lazy" />
+          </div>
+        ` : ""}
         <span class="hackathon-badge">${c.date}</span>
         <h3 style="margin: 0.6rem 0 0.25rem; font-family: var(--font-display);">${c.title}</h3>
         <p style="color: var(--accent-blue); font-size: 0.88rem; margin-bottom: 0.5rem;">${c.issuer}</p>
         <p style="color: var(--text-secondary); font-size: 0.9rem;">${c.description}</p>
       </article>
     `).join("");
+
+    certsGrid.addEventListener("click", (e) => {
+      const thumb = e.target.closest("[data-cert-idx]");
+      if (!thumb || !modal || !modalBody) return;
+      const cert = data.certifications[Number(thumb.dataset.certIdx)];
+      if (!cert) return;
+      modalBody.innerHTML = `
+        <span class="project-category">${cert.date} • ${cert.issuer}</span>
+        <h2 id="modal-title" style="margin: 0.35rem 0 0.75rem; font-family: var(--font-display);">${cert.title}</h2>
+        <img src="${cert.image}" alt="${cert.title}" style="width: 100%; border-radius: 10px; margin: 0.75rem 0;" />
+        <p style="color: var(--text-secondary);">${cert.description}</p>
+      `;
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+    });
   }
 
   // Resume Print / Download PDF

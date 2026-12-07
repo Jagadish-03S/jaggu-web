@@ -1061,6 +1061,27 @@ body {
   padding: 1.5rem;
 }
 
+.cert-thumb-wrap {
+  margin-bottom: 1rem;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  cursor: pointer;
+  background: rgba(5, 8, 17, 0.7);
+}
+
+.cert-thumb {
+  width: 100%;
+  height: 185px;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--transition);
+}
+
+.cert-thumb-wrap:hover .cert-thumb {
+  transform: scale(1.03);
+}
+
 /* Resume */
 .resume-preview {
   border: 1px solid var(--border-subtle);

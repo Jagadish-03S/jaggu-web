@@ -477,26 +477,34 @@ window.PORTFOLIO_DATA = {
   hackathons: [
     {
       title: "Buildathon 2.0 – CIT Gubbi",
-      date: "2025",
+      date: "Oct 30–31, 2026",
       badge: "Top 8 / 178 Teams",
       role: "Main Stage Finalist",
-      description: "National-level 24-hour hackathon. Selected among the top 8 teams out of 178 participating teams and presented our Student Support System on the main stage.",
+      description: "National-level 24-hour hackathon organized by Dept. of CSE, CIT Gubbi & ISTE Karnataka Section. Selected among the top 8 teams out of 178 participating teams and presented our Student Support System on the main stage.",
       project: "Student Support System for identifying students at risk of falling behind."
     },
     {
-      title: "Scaler School of Technology – Yugaantar 2026",
-      date: "2026",
+      title: "Bengaluru Tech Summit 2026",
+      date: "Nov 17–19, 2026",
+      badge: "Business Visitor",
+      role: "Attendee (AI & Beyond)",
+      description: "Attended Bengaluru Tech Summit 2026 at BIEC, Bengaluru, exploring emerging technologies, AI innovations, and industry ecosystems.",
+      project: "Industry & AI Ecosystem Exploration"
+    },
+    {
+      title: "Scaler School of Technology – Yugaantar 2026 (DevForge)",
+      date: "Nov 26–27, 2026",
       badge: "Final Round",
       role: "Team Leader",
-      description: "Reached the final round of Yugaantar 2026 at Scaler School of Technology, leading the team through ideation, architecture, and execution.",
+      description: "Reached the final round of DevForge at Yugaantar 2026, Scaler School of Technology, Bengaluru, leading the team through ideation, architecture, and execution.",
       project: "Team Leadership & Product Engineering"
     },
     {
       title: "AVISHKAAR 2026 – JNNCE Shivamogga",
-      date: "2026",
-      badge: "Participant",
-      role: "Builder & Presenter",
-      description: "Participated in AVISHKAAR 2026 at JNNCE Shivamogga, collaborating and showcasing engineering solutions.",
+      date: "Nov 30 – Dec 1, 2026",
+      badge: "24-Hr Hackathon",
+      role: "Participant",
+      description: "Participated in the 24-hour Hackathon during AVISHKAAR 2026, a Technical Fest organized by the Dept. of CSE & IEEE Student Branch at JNNCE, Shivamogga.",
       project: "Technical Innovation Showcase"
     }
   ],
@@ -581,16 +589,46 @@ window.PORTFOLIO_DATA = {
 
   certifications: [
     {
-      title: "Buildathon 2.0 – Top 8 Finalist",
-      issuer: "CIT Gubbi",
-      date: "2025",
-      description: "Recognized among the top 8 teams out of 178 participating teams in a 24-hour national-level hackathon."
+      title: "Buildathon 2.0 – Certificate of Participation",
+      issuer: "CIT Gubbi & ISTE Karnataka Section",
+      date: "Oct 30–31, 2026",
+      image: "assets/certificates/buildathon-2.0-participation.jpg",
+      description: "Participated in Buildathon-2.0-2K26, a National Level Hackathon (Top 8 / 178 teams)."
     },
     {
-      title: "Yugaantar 2026 – Final Round",
-      issuer: "Scaler School of Technology",
-      date: "2026",
-      description: "Team Leader for the final round of Yugaantar 2026."
+      title: "Buildathon 2.0 – Certificate of Appreciation",
+      issuer: "CIT Gubbi & ISTE Karnataka Section",
+      date: "Oct 30–31, 2026",
+      image: "assets/certificates/buildathon-2.0-appreciation.jpg",
+      description: "Certificate of Appreciation presented to Jain Institute of Technology, Davanagere for active participation."
+    },
+    {
+      title: "Yugaantar 2026 (DevForge) – Certificate of Participation",
+      issuer: "Scaler School of Technology, Bengaluru",
+      date: "Nov 26–27, 2026",
+      image: "assets/certificates/yugaantar-2026-devforge.jpg",
+      description: "Participated in DevForge at Yugaantar 2026, reaching the final round as Team Leader."
+    },
+    {
+      title: "AVISHKAAR 2026 – 24-Hr Hackathon",
+      issuer: "JNNCE, Shivamogga & IEEE Student Branch",
+      date: "Nov 30 – Dec 1, 2026",
+      image: "assets/certificates/avishkaar-2026.jpg",
+      description: "Actively participated in the 24-hour Hackathon during AVISHKAAR 2026 Technical Fest."
+    },
+    {
+      title: "Bengaluru Tech Summit 2026 – Business Visitor Pass",
+      issuer: "Government of Karnataka • BIEC",
+      date: "Nov 17–19, 2026",
+      image: "assets/certificates/bts-2026-pass.jpg",
+      description: "Official Business Visitor Pass for Bengaluru Tech Summit 2026 (AI & Beyond)."
+    },
+    {
+      title: "Bengaluru Tech Summit 2026 – Attendee Badge",
+      issuer: "Government of Karnataka • BIEC",
+      date: "Nov 17–19, 2026",
+      image: "assets/certificates/bts-2026-badge.jpg",
+      description: "Official Business Visitor Attendee Badge for Bengaluru Tech Summit 2026."
     }
   ]
 };
