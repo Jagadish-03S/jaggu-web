@@ -50,6 +50,60 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Continuous 3D Universe Canvas */
+#universe-3d-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -3;
+  pointer-events: none;
+}
+
+/* 3D Holographic Project Exhibition & Tech Orbit */
+.projects-3d-stage {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  margin-bottom: 2.25rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-subtle);
+  background: radial-gradient(circle at center, rgba(56, 189, 248, 0.08) 0%, rgba(5, 8, 17, 0.75) 75%);
+  overflow: hidden;
+}
+
+.projects-3d-hud {
+  position: absolute;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0.4rem 1rem;
+  border-radius: 999px;
+  background: rgba(5, 8, 17, 0.85);
+  border: 1px solid var(--border-accent);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--accent-cyan);
+  pointer-events: none;
+  z-index: 2;
+  white-space: nowrap;
+}
+
+.skills-3d-orbit {
+  width: 100%;
+  height: 240px;
+  margin-bottom: 1.5rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .projects-3d-stage,
+  .skills-3d-orbit {
+    display: none;
+  }
+}
+
 /* Scroll Progress */
 .scroll-progress {
   position: fixed;

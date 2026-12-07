@@ -52,6 +52,9 @@
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
+  <!-- Continuous 3D Universe Canvas (GLSL Liquid-Metal + Particle Tunnel) -->
+  <canvas id="universe-3d-canvas" aria-hidden="true"></canvas>
+
   <!-- Scroll Progress Bar -->
   <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
@@ -105,18 +108,18 @@
             Open to Learning &amp; Opportunities
           </div>
 
-          <p class="hero-greeting">Hi, I'm <span class="text-gradient">Jagadish S</span>.</p>
-          <h1 class="hero-title">I BUILD DIGITAL EXPERIENCES.</h1>
-          <p class="hero-role">Computer Science Engineering Student | Software Developer | Technology Enthusiast</p>
+          <p class="hero-greeting">HELLO, I'M <span class="text-gradient">JAGADISH</span>.</p>
+          <h1 class="hero-title">BUILDING THE DIGITAL FUTURE.</h1>
+          <p class="hero-role">Software Developer | CSE Student | Creative Problem Solver</p>
 
           <p class="hero-desc">
             I transform ideas into practical digital solutions through software development, web technologies, AI-powered applications and creative engineering. I enjoy building meaningful projects that solve real-world problems.
           </p>
 
           <div class="hero-actions">
-            <a href="#featured-projects" class="btn btn-primary">Explore My Projects</a>
-            <a href="#resume" class="btn btn-secondary">Download My Resume</a>
-            <a href="#contact" class="btn btn-outline">Contact Me</a>
+            <a href="#featured-projects" class="btn btn-primary">EXPLORE MY WORK</a>
+            <a href="#resume" class="btn btn-secondary">DOWNLOAD RESUME</a>
+            <a href="#contact" class="btn btn-outline">CONTACT ME</a>
           </div>
 
           <div class="hero-tagline-bar">
@@ -218,6 +221,7 @@
           <p class="section-subtitle">Technologies I have worked with across software, web, databases, AI, and embedded systems.</p>
         </div>
 
+        <div id="skills-3d-orbit" class="skills-3d-orbit" aria-hidden="true"></div>
         <div class="filter-bar" id="skills-filter-bar" role="tablist" aria-label="Skill categories"></div>
         <div class="skills-grid" id="skills-grid"></div>
       </div>
@@ -232,6 +236,9 @@
           <p class="section-subtitle">Flagship software, AI, and IoT systems built to solve practical problems.</p>
         </div>
 
+        <div id="projects-3d-stage" class="projects-3d-stage">
+          <div id="projects-3d-hud" class="projects-3d-hud">Move mouse to explore • Click any 3D frame to inspect</div>
+        </div>
         <div class="featured-grid" id="featured-projects-grid"></div>
       </div>
     </section>
@@ -420,7 +427,7 @@
       <div class="container">
         <div class="section-header">
           <span class="section-kicker">12 // GET IN TOUCH</span>
-          <h2 class="section-title">Contact Me</h2>
+          <h2 class="section-title">HAVE AN IDEA? LET'S BUILD SOMETHING AMAZING.</h2>
           <p class="section-subtitle">Have a project idea, collaboration opportunity, or question? Let's connect.</p>
         </div>
 
@@ -496,8 +503,12 @@
 
   <!-- Scripts -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="js/data.js" defer></script>
+  <script src="js/three-universe.js" defer></script>
   <script src="js/three-hero.js" defer></script>
+  <script src="js/three-gallery.js" defer></script>
   <script src="js/github.js" defer></script>
   <script src="js/main.js" defer></script>
 </body>
