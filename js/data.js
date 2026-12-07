@@ -1,0 +1,596 @@
+/**
+ * JAGADISH.DEV - Central Portfolio Data
+ * Edit this file to add/update projects, skills, achievements, tools, and certifications.
+ */
+
+window.PORTFOLIO_DATA = {
+  profile: {
+    name: "Jagadish S",
+    brand: "JAGADISH.DEV",
+    role: "Computer Science Engineering Student | Software Developer | Technology Enthusiast",
+    tagline: "Learn. Build. Innovate. Repeat.",
+    githubTagline: "The Creative and Collaborative Student",
+    college: "Jain Institute of Technology, Davanagere",
+    degree: "B.E. in Computer Science and Engineering",
+    graduation: "2028",
+    email: "sjagadish89772@gmail.com",
+    github: "https://github.com/Jagadish-03S",
+    githubApiUser: "Jagadish-03S",
+    linkedin: "https://www.linkedin.com/in/jagadish-s-05070a36a",
+    instagram: "https://www.instagram.com/jagadish03/",
+    x: "https://x.com/JagadishS527550",
+    portfolioUrl: "https://jagadish-03s.github.io/"
+  },
+
+  skillCategories: [
+    {
+      id: "languages",
+      name: "Programming Languages",
+      items: [
+        { name: "C", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" },
+        { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
+        { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
+        { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+        { name: "PHP", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" }
+      ]
+    },
+    {
+      id: "frontend",
+      name: "Frontend Development",
+      items: [
+        { name: "HTML5", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
+        { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
+        { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+        { name: "Responsive Web", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" }
+      ]
+    },
+    {
+      id: "backend",
+      name: "Backend Development",
+      items: [
+        { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
+        { name: "Express.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" },
+        { name: "PHP", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" }
+      ]
+    },
+    {
+      id: "databases",
+      name: "Databases",
+      items: [
+        { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
+        { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" },
+        { name: "SQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" }
+      ]
+    },
+    {
+      id: "tools",
+      name: "Development Tools",
+      items: [
+        { name: "VS Code", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" },
+        { name: "Git", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
+        { name: "GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" },
+        { name: "Antigravity", icon: "" },
+        { name: "GitHub Desktop", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" }
+      ]
+    },
+    {
+      id: "infra",
+      name: "Deployment & Infrastructure",
+      items: [
+        { name: "Vercel", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" },
+        { name: "Railway", icon: "" },
+        { name: "Docker", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
+        { name: "XAMPP", icon: "" },
+        { name: "VMware", icon: "" }
+      ]
+    },
+    {
+      id: "ai",
+      name: "AI & Emerging Tech",
+      items: [
+        { name: "Google AI Studio", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" },
+        { name: "AI App Development", icon: "" },
+        { name: "AI-Assisted Dev", icon: "" }
+      ]
+    },
+    {
+      id: "hardware",
+      name: "Additional Technologies",
+      items: [
+        { name: "ESP32", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/embeddedc/embeddedc-original.svg" },
+        { name: "LoRa (SX1278)", icon: "" },
+        { name: "OLED SSD1306", icon: "" },
+        { name: "Unity", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" }
+      ]
+    }
+  ],
+
+  projects: [
+    {
+      id: "campushub",
+      title: "CampusHub – College Management System",
+      category: "Full-Stack",
+      featured: true,
+      status: "Completed",
+      shortDesc: "Comprehensive college management platform streamlining student records, attendance, timetables, and faculty workflows.",
+      problem: "Educational institutions often rely on fragmented spreadsheets and manual paperwork for attendance, student tracking, and academic notices.",
+      solution: "Built a centralized web application with role-based dashboards for students, faculty, and administrators to manage academic operations seamlessly.",
+      architecture: "Client-Server web architecture with RESTful endpoints, relational database schema for users/courses/attendance, and responsive UI.",
+      features: [
+        "Role-based access control (Admin, Faculty, Student)",
+        "Attendance tracking and academic schedule management",
+        "Centralized notice board and resource sharing",
+        "Responsive dashboard interface"
+      ],
+      techStack: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Designing a normalized relational schema that handles multi-department enrollments and attendance queries efficiently."
+    },
+    {
+      id: "agrimitra-ai",
+      title: "AgriMitra AI – Smart Agriculture Assistant",
+      category: "AI & ML",
+      featured: true,
+      status: "Completed",
+      shortDesc: "AI-powered agricultural assistant helping farmers with crop guidance, disease insights, and smart farming decisions.",
+      problem: "Small-scale farmers often lack timely, accessible guidance on crop health, weather impacts, and modern agricultural practices.",
+      solution: "Developed an intelligent assistant leveraging AI APIs to provide actionable crop recommendations and farming support in an accessible interface.",
+      architecture: "Frontend web interface connected to AI inference endpoints with structured prompt engineering for agricultural domain accuracy.",
+      features: [
+        "AI-driven crop and soil advisory",
+        "Pest and disease symptom analysis",
+        "Clean, accessible UI for quick queries",
+        "Actionable seasonal recommendations"
+      ],
+      techStack: ["JavaScript", "HTML5", "CSS3", "Google AI Studio", "Node.js"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Structuring AI prompts to deliver reliable, concise, and locally relevant agricultural advice without overwhelming the user."
+    },
+    {
+      id: "landslide-sentinel",
+      title: "Landslide Sentinel AI",
+      category: "AI & IoT",
+      featured: true,
+      status: "In Progress",
+      shortDesc: "Early warning and risk-monitoring system combining environmental data analysis with AI to detect landslide-prone conditions.",
+      problem: "Hilly and monsoon-heavy regions face sudden landslide risks where delayed alerts can lead to severe infrastructure and human loss.",
+      solution: "Created a monitoring concept and dashboard that evaluates terrain, rainfall, and sensor indicators to flag high-risk zones early.",
+      architecture: "Data ingestion pipeline feeding environmental parameters into risk-assessment logic and a real-time alert dashboard.",
+      features: [
+        "Real-time risk level visualization",
+        "Environmental threshold monitoring",
+        "Automated alert status indicators",
+        "Historical trend tracking"
+      ],
+      techStack: ["Python", "JavaScript", "HTML5", "CSS3", "AI"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Balancing false-positive sensitivity with timely early-warning thresholds across varying terrain conditions."
+    },
+    {
+      id: "lora-irrigation",
+      title: "LoRa-Based Smart Irrigation System",
+      category: "IoT & Hardware",
+      featured: true,
+      status: "Completed",
+      shortDesc: "Long-range wireless agricultural water pump monitoring and control system using ESP32 and SX1278 LoRa transceivers.",
+      problem: "Rural farmlands often lack reliable Wi-Fi or cellular coverage, making remote water pump control and irrigation monitoring difficult.",
+      solution: "Engineered a point-to-point LoRa communication system using ESP32 microcontrollers and SX1278 modules with OLED status feedback.",
+      architecture: "Transmitter-Receiver embedded architecture using RadioLib over 433MHz LoRa, with SSD1306 OLED displays for real-time telemetry.",
+      features: [
+        "Long-range wireless pump control without internet",
+        "Real-time status feedback on OLED SSD1306",
+        "Low-power ESP32 + SX1278 hardware integration",
+        "Reliable packet acknowledgment"
+      ],
+      techStack: ["ESP32", "SX1278 LoRa", "OLED SSD1306", "RadioLib", "Embedded C/C++"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Tuning LoRa spreading factors and packet timing in RadioLib to maintain stable communication over long distances."
+    },
+    {
+      id: "seenanaik-construction",
+      title: "Seenanaik Construction Manager",
+      category: "Full-Stack",
+      featured: true,
+      status: "Completed",
+      shortDesc: "Project and site management web application tailored for tracking construction progress, materials, and client updates.",
+      problem: "Construction workflows involve tracking multiple sites, material inventories, and labor schedules, which is error-prone on paper.",
+      solution: "Built a structured web application to organize project milestones, resource logs, and client-facing progress summaries.",
+      architecture: "Modular web frontend paired with a relational database backend for project, material, and milestone records.",
+      features: [
+        "Site progress and milestone tracking",
+        "Material and resource logging",
+        "Client-ready project overview",
+        "Responsive desktop and mobile layout"
+      ],
+      techStack: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Creating an intuitive data-entry flow that works smoothly for on-site managers on mobile devices."
+    },
+    {
+      id: "my-family",
+      title: "My Family – Family Website",
+      category: "Web App",
+      featured: true,
+      status: "Completed",
+      shortDesc: "A dedicated personal web space celebrating family memories, milestones, and shared stories in an elegant layout.",
+      problem: "Family photos and milestones are often scattered across devices and messaging apps without a unified, lasting home.",
+      solution: "Designed and built a warm, responsive website to curate family profiles, galleries, and important events.",
+      architecture: "Static responsive web application with clean semantic HTML, custom CSS styling, and interactive gallery components.",
+      features: [
+        "Curated family member profiles",
+        "Responsive photo gallery",
+        "Clean, accessible navigation",
+        "Fast static deployment"
+      ],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Optimizing image loading and layout responsiveness across different screen sizes."
+    },
+    {
+      id: "scholorsetu",
+      title: "ScholarSetu / Scholarship Matchmaker",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Platform helping students discover and match with relevant scholarships based on eligibility criteria.",
+      problem: "Students miss out on financial aid because scholarship information is scattered and hard to filter.",
+      solution: "Built a structured matching interface that filters scholarships by academic profile and eligibility.",
+      architecture: "Web application with structured criteria filtering and clean card-based results.",
+      features: ["Eligibility-based filtering", "Detailed scholarship cards", "Bookmarking & quick links"],
+      techStack: ["HTML5", "CSS3", "JavaScript", "Node.js"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Normalizing diverse scholarship eligibility rules into a simple filterable model."
+    },
+    {
+      id: "beatflow",
+      title: "BeatFlow",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Interactive web music player and audio experience with smooth controls and modern dark UI.",
+      problem: "Standard web audio players often feel clunky and lack visual polish.",
+      solution: "Created a sleek, responsive audio interface with playlist management and real-time playback controls.",
+      architecture: "Client-side JavaScript application utilizing the Web Audio / HTML5 Audio API.",
+      features: ["Custom playback controls", "Playlist queue", "Responsive dark interface"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Synchronizing UI progress bars and state transitions smoothly during track changes."
+    },
+    {
+      id: "placement-route",
+      title: "PlacementRoute",
+      category: "Full-Stack",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Structured roadmap and preparation tracker for engineering students gearing up for campus placements.",
+      problem: "Students preparing for placements struggle to organize DSA, core CS, and aptitude preparation.",
+      solution: "Developed a guided roadmap web app with topic checklists and progress tracking.",
+      architecture: "Modular frontend with persistent state tracking for preparation milestones.",
+      features: ["Topic-wise placement roadmap", "Progress tracking", "Resource links"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Organizing a broad curriculum into bite-sized, actionable milestones."
+    },
+    {
+      id: "placement-quiz",
+      title: "Placement Quiz",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Interactive quiz application for practicing technical and aptitude placement questions with instant scoring.",
+      problem: "Students need quick, distraction-free practice tests for placement prep.",
+      solution: "Built a timed quiz engine with instant feedback and score summaries.",
+      architecture: "Client-side JavaScript quiz engine with question bank management.",
+      features: ["Timed practice mode", "Instant answer feedback", "Score breakdown"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Managing timer state and preventing accidental navigation mid-quiz."
+    },
+    {
+      id: "janashakti",
+      title: "JANASHAKTI",
+      category: "Web App",
+      featured: false,
+      status: "In Progress",
+      shortDesc: "Civic engagement and community empowerment platform connecting citizens with local resources and initiatives.",
+      problem: "Community members often lack a unified digital channel to coordinate local civic initiatives.",
+      solution: "Designed a community-first web portal for reporting, organizing, and tracking local efforts.",
+      architecture: "Responsive web frontend with structured community modules.",
+      features: ["Community initiative board", "Resource directory", "Accessible UI"],
+      techStack: ["HTML5", "CSS3", "JavaScript", "Node.js"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Designing an inclusive interface usable by diverse age groups."
+    },
+    {
+      id: "janasathi",
+      title: "JANASATHI",
+      category: "Web App",
+      featured: false,
+      status: "In Progress",
+      shortDesc: "Public service assistance platform simplifying access to essential government and community services.",
+      problem: "Navigating public service procedures and documentation requirements can be confusing.",
+      solution: "Created a guided assistance interface that breaks down service steps clearly.",
+      architecture: "Web application with categorized service guides and search.",
+      features: ["Step-by-step service guides", "Quick search", "Mobile-friendly layout"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Presenting complex procedural information in a clean, readable format."
+    },
+    {
+      id: "agriconnect-ai",
+      title: "AgriConnect AI",
+      category: "AI & ML",
+      featured: false,
+      status: "Concept",
+      shortDesc: "AI-enabled platform connecting farmers with market insights, buyers, and smart agricultural tools.",
+      problem: "Farmers face information asymmetry regarding market prices and direct buyer connections.",
+      solution: "Prototyped an AI-assisted marketplace and advisory concept.",
+      architecture: "Web interface integrating AI query support with market listing concepts.",
+      features: ["AI market insights", "Direct connect concept", "Crop advisory"],
+      techStack: ["JavaScript", "Google AI Studio", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Designing a low-bandwidth friendly experience."
+    },
+    {
+      id: "student-support",
+      title: "Student Support System",
+      category: "Full-Stack",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Buildathon 2.0 Top-8 finalist project designed to identify students at risk of falling behind academically.",
+      problem: "At-risk students are often identified too late in the semester for effective intervention.",
+      solution: "Built an early-intervention dashboard analyzing attendance and academic indicators to alert mentors.",
+      architecture: "Web dashboard with risk-scoring logic and mentor notification workflows.",
+      features: ["At-risk student identification", "Mentor alert dashboard", "Attendance & grade tracking"],
+      techStack: ["JavaScript", "Python", "HTML5", "CSS3", "MySQL"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Building a working prototype within the 24-hour Buildathon 2.0 hackathon."
+    },
+    {
+      id: "jisha-ai",
+      title: "JISHA AI Assistant",
+      category: "AI & ML",
+      featured: false,
+      status: "In Progress",
+      shortDesc: "Personal AI assistant web application for productivity, quick answers, and task support.",
+      problem: "Switching between multiple tools for quick coding and productivity queries slows down workflow.",
+      solution: "Developed a custom AI assistant interface tailored to developer and student workflows.",
+      architecture: "Frontend chat interface connected to Gemini / Google AI Studio APIs.",
+      features: ["Conversational AI interface", "Context-aware responses", "Clean dark UI"],
+      techStack: ["JavaScript", "Google AI Studio", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Handling streaming responses and markdown rendering cleanly."
+    },
+    {
+      id: "escapearrow",
+      title: "EscapeArrow",
+      category: "Game / Interactive",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Interactive browser-based arcade/puzzle game built with smooth canvas physics and responsive controls.",
+      problem: "Exploring game loop architecture and collision physics in the browser.",
+      solution: "Built a fast-paced interactive game with score tracking and level progression.",
+      architecture: "HTML5 Canvas / Unity-inspired game loop with keyboard and touch controls.",
+      features: ["Smooth 60fps game loop", "Collision detection", "Score tracking"],
+      techStack: ["JavaScript", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Maintaining consistent frame-rate independent movement."
+    },
+    {
+      id: "scribepulse",
+      title: "ScribePulse",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Distraction-free writing and note-taking web app with live word metrics and clean typography.",
+      problem: "Heavy word processors clutter the writing experience.",
+      solution: "Created a minimal, dark-themed writing space with local persistence.",
+      architecture: "Client-side web app using LocalStorage for instant auto-save.",
+      features: ["Live word & character count", "Auto-save", "Clean distraction-free UI"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Ensuring zero data loss on browser refresh."
+    },
+    {
+      id: "pixelsoul",
+      title: "PixelSoul",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Creative digital showcase and visual gallery highlighting pixel art and interactive design.",
+      problem: "Showcasing crisp visual assets with smooth transitions.",
+      solution: "Built a curated gallery experience with responsive grid layouts.",
+      architecture: "Static web application with CSS Grid and custom transitions.",
+      features: ["Responsive visual grid", "Lightbox preview", "Smooth hover states"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Preserving crisp rendering across high-DPI displays."
+    },
+    {
+      id: "fastbite",
+      title: "FastBite",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Modern food ordering and menu browsing web interface with cart management.",
+      problem: "Demonstrating a fast, intuitive e-commerce/food ordering flow.",
+      solution: "Developed an interactive menu with category filters and dynamic cart calculations.",
+      architecture: "Frontend web app with state-driven cart and order summary.",
+      features: ["Category filtering", "Dynamic cart", "Responsive mobile layout"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Managing cart state updates cleanly across categories."
+    },
+    {
+      id: "smart-campus",
+      title: "Smart Campus",
+      category: "Full-Stack",
+      featured: false,
+      status: "Concept",
+      shortDesc: "Integrated smart campus concept combining student services, navigation, and digital notices.",
+      problem: "Campus services are often disconnected across different portals.",
+      solution: "Unified campus utilities into a single modern web portal.",
+      architecture: "Modular web architecture designed for campus-wide services.",
+      features: ["Campus directory", "Digital notices", "Service hub"],
+      techStack: ["HTML5", "CSS3", "JavaScript", "Node.js"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Structuring multiple campus modules into a cohesive UX."
+    },
+    {
+      id: "hospital-management",
+      title: "Hospital Management System",
+      category: "Full-Stack",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Database-driven system for managing patient records, appointments, and doctor schedules.",
+      problem: "Manual patient record keeping slows down clinic workflows.",
+      solution: "Built a relational database-backed web application for patient and appointment management.",
+      architecture: "PHP/MySQL or Node/SQL backend with structured CRUD operations.",
+      features: ["Patient registration", "Appointment scheduling", "Doctor availability"],
+      techStack: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S",
+      liveUrl: "",
+      challenges: "Preventing scheduling conflicts in database queries."
+    }
+  ],
+
+  hackathons: [
+    {
+      title: "Buildathon 2.0 – CIT Gubbi",
+      date: "2025",
+      badge: "Top 8 / 178 Teams",
+      role: "Main Stage Finalist",
+      description: "National-level 24-hour hackathon. Selected among the top 8 teams out of 178 participating teams and presented our Student Support System on the main stage.",
+      project: "Student Support System for identifying students at risk of falling behind."
+    },
+    {
+      title: "Scaler School of Technology – Yugaantar 2026",
+      date: "2026",
+      badge: "Final Round",
+      role: "Team Leader",
+      description: "Reached the final round of Yugaantar 2026 at Scaler School of Technology, leading the team through ideation, architecture, and execution.",
+      project: "Team Leadership & Product Engineering"
+    },
+    {
+      title: "AVISHKAAR 2026 – JNNCE Shivamogga",
+      date: "2026",
+      badge: "Participant",
+      role: "Builder & Presenter",
+      description: "Participated in AVISHKAAR 2026 at JNNCE Shivamogga, collaborating and showcasing engineering solutions.",
+      project: "Technical Innovation Showcase"
+    }
+  ],
+
+  research: [
+    {
+      title: "LoRa-Based Smart Irrigation Control and Monitoring System Using ESP32 and SX1278",
+      status: "Ongoing Hardware & Systems Research",
+      description: "An IoT-based irrigation project exploring long-range wireless communication for monitoring and controlling agricultural water pump systems in areas without reliable cellular or Wi-Fi infrastructure.",
+      technologies: ["ESP32", "SX1278 LoRa", "OLED SSD1306", "RadioLib", "Embedded C/C++"]
+    }
+  ],
+
+  devTools: [
+    {
+      category: "Code Editors",
+      tools: [
+        { name: "Visual Studio Code", desc: "Primary code editor for web & systems", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" },
+        { name: "Antigravity", desc: "AI-native agentic development environment", icon: "" }
+      ]
+    },
+    {
+      category: "Version Control",
+      tools: [
+        { name: "Git", desc: "Distributed version control", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" },
+        { name: "GitHub", desc: "Code hosting & collaboration", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" },
+        { name: "GitHub Desktop", desc: "Visual Git workflow client", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" }
+      ]
+    },
+    {
+      category: "Hosting & Deployment",
+      tools: [
+        { name: "Vercel", desc: "Frontend & serverless deployment", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" },
+        { name: "Railway", desc: "Full-stack & database hosting", icon: "" }
+      ]
+    },
+    {
+      category: "Backend & Local Dev",
+      tools: [
+        { name: "Node.js", desc: "JavaScript runtime", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
+        { name: "Express.js", desc: "Minimalist web framework", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" },
+        { name: "XAMPP", desc: "Local Apache, PHP & MariaDB stack", icon: "" },
+        { name: "MySQL", desc: "Relational database management", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" }
+      ]
+    },
+    {
+      category: "Infrastructure",
+      tools: [
+        { name: "Docker Desktop", desc: "Containerized local environments", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
+        { name: "VMware Workstation", desc: "Virtualization & OS testing", icon: "" }
+      ]
+    },
+    {
+      category: "AI Development",
+      tools: [
+        { name: "Google AI Studio", desc: "Gemini prototyping & prompt engineering", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" },
+        { name: "AI-Assisted Coding", desc: "Modern AI-accelerated workflows", icon: "" }
+      ]
+    },
+    {
+      category: "Creative & Multimedia",
+      tools: [
+        { name: "OBS Studio", desc: "Screen recording & demo capture", icon: "" },
+        { name: "VN Video Editor", desc: "Project demo video editing", icon: "" }
+      ]
+    },
+    {
+      category: "3D & Interactive",
+      tools: [
+        { name: "Unity", desc: "Interactive 3D & game development", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" }
+      ]
+    },
+    {
+      category: "Browsers",
+      tools: [
+        { name: "Google Chrome", desc: "Primary DevTools & testing", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" },
+        { name: "Microsoft Edge", desc: "Cross-browser verification", icon: "" },
+        { name: "Brave", desc: "Privacy-focused testing", icon: "" }
+      ]
+    }
+  ],
+
+  certifications: [
+    {
+      title: "Buildathon 2.0 – Top 8 Finalist",
+      issuer: "CIT Gubbi",
+      date: "2025",
+      description: "Recognized among the top 8 teams out of 178 participating teams in a 24-hour national-level hackathon."
+    },
+    {
+      title: "Yugaantar 2026 – Final Round",
+      issuer: "Scaler School of Technology",
+      date: "2026",
+      description: "Team Leader for the final round of Yugaantar 2026."
+    }
+  ]
+};
