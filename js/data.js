@@ -207,8 +207,8 @@ window.PORTFOLIO_DATA = {
         "Responsive desktop and mobile layout"
       ],
       techStack: ["HTML5", "CSS3", "JavaScript", "PHP", "MySQL"],
-      githubUrl: "https://github.com/Jagadish-03S",
-      liveUrl: "",
+      githubUrl: "https://github.com/Jagadish-03S/Seenanaik",
+      liveUrl: "https://seenanaik.vercel.app",
       challenges: "Creating an intuitive data-entry flow that works smoothly for on-site managers on mobile devices."
     },
     {
@@ -228,7 +228,7 @@ window.PORTFOLIO_DATA = {
         "Fast static deployment"
       ],
       techStack: ["HTML5", "CSS3", "JavaScript"],
-      githubUrl: "https://github.com/Jagadish-03S",
+      githubUrl: "https://github.com/Jagadish-03S/My-Family",
       liveUrl: "",
       challenges: "Optimizing image loading and layout responsiveness across different screen sizes."
     },
@@ -260,7 +260,7 @@ window.PORTFOLIO_DATA = {
       architecture: "Client-side JavaScript application utilizing the Web Audio / HTML5 Audio API.",
       features: ["Custom playback controls", "Playlist queue", "Responsive dark interface"],
       techStack: ["HTML5", "CSS3", "JavaScript"],
-      githubUrl: "https://github.com/Jagadish-03S",
+      githubUrl: "https://github.com/Jagadish-03S/BeatFlow",
       liveUrl: "",
       challenges: "Synchronizing UI progress bars and state transitions smoothly during track changes."
     },
@@ -276,7 +276,7 @@ window.PORTFOLIO_DATA = {
       architecture: "Modular frontend with persistent state tracking for preparation milestones.",
       features: ["Topic-wise placement roadmap", "Progress tracking", "Resource links"],
       techStack: ["HTML5", "CSS3", "JavaScript"],
-      githubUrl: "https://github.com/Jagadish-03S",
+      githubUrl: "https://github.com/Jagadish-03S/PlcementRoute",
       liveUrl: "",
       challenges: "Organizing a broad curriculum into bite-sized, actionable milestones."
     },
@@ -308,7 +308,7 @@ window.PORTFOLIO_DATA = {
       architecture: "Responsive web frontend with structured community modules.",
       features: ["Community initiative board", "Resource directory", "Accessible UI"],
       techStack: ["HTML5", "CSS3", "JavaScript", "Node.js"],
-      githubUrl: "https://github.com/Jagadish-03S",
+      githubUrl: "https://github.com/Jagadish-03S/JANASHAKTI",
       liveUrl: "",
       challenges: "Designing an inclusive interface usable by diverse age groups."
     },
@@ -388,7 +388,7 @@ window.PORTFOLIO_DATA = {
       architecture: "HTML5 Canvas / Unity-inspired game loop with keyboard and touch controls.",
       features: ["Smooth 60fps game loop", "Collision detection", "Score tracking"],
       techStack: ["JavaScript", "HTML5", "CSS3"],
-      githubUrl: "https://github.com/Jagadish-03S",
+      githubUrl: "https://github.com/Jagadish-03S/EscapeArrow",
       liveUrl: "",
       challenges: "Maintaining consistent frame-rate independent movement."
     },
@@ -436,8 +436,8 @@ window.PORTFOLIO_DATA = {
       architecture: "Frontend web app with state-driven cart and order summary.",
       features: ["Category filtering", "Dynamic cart", "Responsive mobile layout"],
       techStack: ["HTML5", "CSS3", "JavaScript"],
-      githubUrl: "https://github.com/Jagadish-03S",
-      liveUrl: "",
+      githubUrl: "https://github.com/Jagadish-03S/FastBite",
+      liveUrl: "https://jagadish-03s.github.io/FastBite/",
       challenges: "Managing cart state updates cleanly across categories."
     },
     {
@@ -471,6 +471,102 @@ window.PORTFOLIO_DATA = {
       githubUrl: "https://github.com/Jagadish-03S",
       liveUrl: "",
       challenges: "Preventing scheduling conflicts in database queries."
+    },
+    {
+      id: "virtualcampus-3d",
+      title: "VirtualCampus-3D",
+      category: "Game / Interactive",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Interactive 3D virtual campus exploration experience built with JavaScript.",
+      problem: "Navigating a large campus can be difficult for new students and visitors.",
+      solution: "Created a 3D virtual campus environment in the browser.",
+      architecture: "Client-side 3D web application using JavaScript.",
+      features: ["3D campus navigation", "Interactive environment", "Browser-based rendering"],
+      techStack: ["JavaScript", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S/VirtualCampus-3D",
+      liveUrl: "",
+      challenges: "Optimizing 3D scene rendering for smooth browser performance."
+    },
+    {
+      id: "spm-examination-portal",
+      title: "SPM Examination Portal",
+      category: "Full-Stack",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Online examination portal built with TypeScript for structured assessments.",
+      problem: "Conducting and managing structured online exams requires reliable state and timing.",
+      solution: "Developed a TypeScript-based examination portal deployed on Netlify.",
+      architecture: "TypeScript web application with modular assessment views.",
+      features: ["Structured exam interface", "Deployed live on Netlify", "Responsive layout"],
+      techStack: ["TypeScript", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S/SPM_Examination_Portal",
+      liveUrl: "https://spmnetlify.netlify.app/",
+      challenges: "Maintaining type safety across exam state transitions."
+    },
+    {
+      id: "jeevansetu",
+      title: "JeevanSetu",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Web platform built with JavaScript to connect communities with essential support.",
+      problem: "Bridging the gap between people seeking help and available resources.",
+      solution: "Built a clean, accessible web application in JavaScript.",
+      architecture: "Modular JavaScript frontend.",
+      features: ["Resource discovery", "Accessible UI", "Responsive design"],
+      techStack: ["JavaScript", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S/JeevanSetu",
+      liveUrl: "",
+      challenges: "Designing a clear and intuitive user flow."
+    },
+    {
+      id: "rm-ipr-mcq-game",
+      title: "RM & IPR MCQ Test Game",
+      category: "Game / Interactive",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Interactive TypeScript MCQ test game for Research Methodology & Intellectual Property Rights.",
+      problem: "Preparing for RM & IPR exams can be dry without interactive practice.",
+      solution: "Turned MCQ practice into an engaging TypeScript web game.",
+      architecture: "TypeScript client-side quiz game.",
+      features: ["Interactive MCQ gameplay", "Instant feedback", "Score tracking"],
+      techStack: ["TypeScript", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S/RM_IPR_MCQ_Test_Game",
+      liveUrl: "",
+      challenges: "Structuring question banks cleanly in TypeScript."
+    },
+    {
+      id: "web-technology-lab",
+      title: "Web Technology Lab",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Collection of Web Technology laboratory experiments and interactive demos.",
+      problem: "Organizing and showcasing university Web Technology lab programs.",
+      solution: "Published a structured repository and live GitHub Pages site.",
+      architecture: "Static HTML/CSS/JS lab modules.",
+      features: ["Complete lab programs", "Live GitHub Pages demo", "Clean code"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S/Web-Technology-Lab",
+      liveUrl: "https://jagadish-03s.github.io/Web-Technology-Lab/",
+      challenges: "Ensuring every lab experiment runs cleanly standalone."
+    },
+    {
+      id: "a-little-surprise",
+      title: "A Little Surprise",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Creative interactive web experience built with JavaScript and deployed on Netlify.",
+      problem: "Crafting a delightful, interactive web surprise.",
+      solution: "Built a custom animated web experience.",
+      architecture: "Client-side JavaScript application.",
+      features: ["Interactive animations", "Live Netlify deployment", "Mobile friendly"],
+      techStack: ["JavaScript", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S/A-little-Surprise-",
+      liveUrl: "https://surprisen.netlify.app",
+      challenges: "Polishing animation timing across devices."
     }
   ],
 
