@@ -381,6 +381,19 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // 3D College ID Flip Card (Tap / Click support for mobile & keyboard)
+  document.querySelectorAll(".id-flip-card").forEach((card) => {
+    card.addEventListener("click", () => {
+      card.classList.toggle("flipped");
+    });
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        card.classList.toggle("flipped");
+      }
+    });
+  });
+
   // Contact Form (validated, opens user's email client with prefilled subject & body)
   const contactForm = document.getElementById("contact-form");
   const contactStatus = document.getElementById("contact-form-status");
