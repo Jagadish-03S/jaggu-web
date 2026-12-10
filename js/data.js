@@ -567,6 +567,38 @@ window.PORTFOLIO_DATA = {
       githubUrl: "https://github.com/Jagadish-03S/A-little-Surprise-",
       liveUrl: "https://surprisen.netlify.app",
       challenges: "Polishing animation timing across devices."
+    },
+    {
+      id: "realitycheck-ai",
+      title: "RealityCheck-AI",
+      category: "AI & ML",
+      featured: false,
+      status: "In Progress",
+      shortDesc: "AI-powered verification and reality-check web application built with TypeScript.",
+      problem: "Evaluating claims and digital information quickly requires structured AI-assisted verification.",
+      solution: "Built a TypeScript-based AI analysis interface for checking and validating information.",
+      architecture: "Modular TypeScript frontend.",
+      features: ["AI-assisted verification", "TypeScript architecture", "Clean dark UI"],
+      techStack: ["TypeScript", "AI", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S/RealityCheck-AI",
+      liveUrl: "",
+      challenges: "Structuring AI prompts and responses for clear, reliable verification."
+    },
+    {
+      id: "documind",
+      title: "DocuMind",
+      category: "AI & ML",
+      featured: false,
+      status: "In Progress",
+      shortDesc: "Intelligent document understanding and AI assistant application built with TypeScript.",
+      problem: "Extracting key insights from dense documents manually is time-consuming.",
+      solution: "Created a TypeScript web application for AI-powered document analysis.",
+      architecture: "TypeScript frontend with AI document processing.",
+      features: ["Document analysis", "AI-powered insights", "Responsive interface"],
+      techStack: ["TypeScript", "AI", "HTML5", "CSS3"],
+      githubUrl: "https://github.com/Jagadish-03S/DocuMind",
+      liveUrl: "",
+      challenges: "Handling document context cleanly for accurate AI responses."
     }
   ],
 
