@@ -14,6 +14,7 @@ window.PORTFOLIO_DATA = {
     degree: "B.E. in Computer Science and Engineering",
     graduation: "2028",
     email: "sjagadish89772@gmail.com",
+    phone: "+91 9148858149",
     github: "https://github.com/Jagadish-03S",
     githubApiUser: "Jagadish-03S",
     linkedin: "https://www.linkedin.com/in/jagadish-s-05070a36a",
@@ -31,6 +32,7 @@ window.PORTFOLIO_DATA = {
         { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
         { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
         { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+        { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
         { name: "PHP", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" }
       ]
     },
@@ -78,6 +80,8 @@ window.PORTFOLIO_DATA = {
       name: "Deployment & Infrastructure",
       items: [
         { name: "Vercel", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" },
+        { name: "Netlify", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" },
+        { name: "GitHub Pages", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" },
         { name: "Railway", icon: "" },
         { name: "Docker", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
         { name: "XAMPP", icon: "" },
@@ -666,6 +670,8 @@ window.PORTFOLIO_DATA = {
       category: "Hosting & Deployment",
       tools: [
         { name: "Vercel", desc: "Frontend & serverless deployment", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" },
+        { name: "Netlify", desc: "Static & web app hosting", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" },
+        { name: "GitHub Pages", desc: "Direct repository static hosting", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" },
         { name: "Railway", desc: "Full-stack & database hosting", icon: "" }
       ]
     },
