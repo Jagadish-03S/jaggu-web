@@ -638,6 +638,14 @@ window.PORTFOLIO_DATA = {
       role: "Participant",
       description: "Participated in the 24-hour Hackathon during AVISHKAAR 2026, a Technical Fest organized by the Dept. of CSE & IEEE Student Branch at JNNCE, Shivamogga.",
       project: "Technical Innovation Showcase"
+    },
+    {
+      title: "CODE RUSH – 24 Hours Hackathon (IGNITRON 2K26)",
+      date: "Dec 3–5, 2026",
+      badge: "24-Hr Hackathon",
+      role: "Participant (AI in Healthcare)",
+      description: "Participated in CODE RUSH – 24 Hours Hackathon (AI in Healthcare), conducted as part of IGNITRON 2K26, the National Level Tech Fest of GM University, Davangere.",
+      project: "AI in Healthcare"
     }
   ],
 
@@ -763,6 +771,13 @@ window.PORTFOLIO_DATA = {
       date: "Nov 17–19, 2026",
       image: "assets/certificates/bts-2026-badge.jpg",
       description: "Official Business Visitor Attendee Badge for Bengaluru Tech Summit 2026."
+    },
+    {
+      title: "CODE RUSH – 24 Hours Hackathon (IGNITRON 2K26)",
+      issuer: "GM University, Davangere & ISTE",
+      date: "Dec 3–5, 2026",
+      image: "assets/certificates/ignitron-2k26-code-rush.jpg",
+      description: "Certificate of Participation in CODE RUSH – 24 Hours Hackathon (AI in Healthcare) at IGNITRON 2K26."
     }
   ]
 };
