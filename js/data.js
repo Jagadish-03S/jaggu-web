@@ -646,6 +646,22 @@ window.PORTFOLIO_DATA = {
       role: "Participant (AI in Healthcare)",
       description: "Participated in CODE RUSH – 24 Hours Hackathon (AI in Healthcare), conducted as part of IGNITRON 2K26, the National Level Tech Fest of GM University, Davangere.",
       project: "AI in Healthcare"
+    },
+    {
+      title: "STARTATHON (IGNITRON 2K26)",
+      date: "Dec 3–5, 2026",
+      badge: "National Tech Fest",
+      role: "Participant",
+      description: "Actively participated in STARTATHON, conducted as part of IGNITRON 2K26, the National Level Tech Fest of GM University, Davangere.",
+      project: "Startup Ideation & Pitching"
+    },
+    {
+      title: "ENGINEER'S EYE (IGNITRON 2K26)",
+      date: "Dec 3–5, 2026",
+      badge: "National Tech Fest",
+      role: "Participant",
+      description: "Actively participated in ENGINEER'S EYE, conducted as part of IGNITRON 2K26, the National Level Tech Fest of GM University, Davangere.",
+      project: "Engineering Problem Solving"
     }
   ],
 
@@ -778,6 +794,20 @@ window.PORTFOLIO_DATA = {
       date: "Dec 3–5, 2026",
       image: "assets/certificates/ignitron-2k26-code-rush.jpg",
       description: "Certificate of Participation in CODE RUSH – 24 Hours Hackathon (AI in Healthcare) at IGNITRON 2K26."
+    },
+    {
+      title: "STARTATHON – Certificate of Participation (IGNITRON 2K26)",
+      issuer: "GM University, Davangere & ISTE",
+      date: "Dec 3–5, 2026",
+      image: "assets/certificates/ignitron-2k26-startathon.jpg",
+      description: "Certificate of Participation in STARTATHON at IGNITRON 2K26 National Level Tech Fest."
+    },
+    {
+      title: "ENGINEER'S EYE – Certificate of Participation (IGNITRON 2K26)",
+      issuer: "GM University, Davangere & ISTE",
+      date: "Dec 3–5, 2026",
+      image: "assets/certificates/ignitron-2k26-engineers-eye.jpg",
+      description: "Certificate of Participation in ENGINEER'S EYE at IGNITRON 2K26 National Level Tech Fest."
     }
   ]
 };
