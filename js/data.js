@@ -603,6 +603,38 @@ window.PORTFOLIO_DATA = {
       githubUrl: "https://github.com/Jagadish-03S/DocuMind",
       liveUrl: "",
       challenges: "Handling document context cleanly for accurate AI responses."
+    },
+    {
+      id: "jaggu-websuite",
+      title: "Jaggu-WebSuite",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "Multi-tool web suite and utility collection deployed on GitHub Pages.",
+      problem: "Everyday web utilities and mini-apps are often scattered across different sites.",
+      solution: "Bundled a clean suite of interactive web tools into a single responsive site.",
+      architecture: "Static HTML/CSS/JS web suite.",
+      features: ["Unified web utilities", "Live GitHub Pages deployment", "Responsive layout"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S/Jaggu-WebSuite",
+      liveUrl: "https://jagadish-03s.github.io/Jaggu-WebSuite/",
+      challenges: "Keeping all suite tools fast and consistent in one interface."
+    },
+    {
+      id: "jaggu-ai",
+      title: "Jaggu_AI",
+      category: "AI & ML",
+      featured: false,
+      status: "In Progress",
+      shortDesc: "Python-based AI assistant and automation project.",
+      problem: "Automating everyday developer and personal workflows with AI.",
+      solution: "Built a modular Python AI project for intelligent assistance.",
+      architecture: "Python AI application.",
+      features: ["AI-powered responses", "Python modular structure", "Extensible workflows"],
+      techStack: ["Python", "AI"],
+      githubUrl: "https://github.com/Jagadish-03S/Jaggu_AI",
+      liveUrl: "",
+      challenges: "Structuring clean prompt and response pipelines in Python."
     }
   ],
 
