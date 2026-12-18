@@ -635,6 +635,22 @@ window.PORTFOLIO_DATA = {
       githubUrl: "https://github.com/Jagadish-03S/Jaggu_AI",
       liveUrl: "",
       challenges: "Structuring clean prompt and response pipelines in Python."
+    },
+    {
+      id: "gestureos",
+      title: "GestureOS",
+      category: "AI & ML",
+      featured: false,
+      status: "In Progress",
+      shortDesc: "Python-based hand gesture recognition and OS control interface.",
+      problem: "Interacting with desktop controls hands-free requires accurate real-time gesture tracking.",
+      solution: "Built a Python gesture-control system for mapping hand movements to OS actions.",
+      architecture: "Python computer vision & gesture mapping pipeline.",
+      features: ["Hand gesture recognition", "Hands-free OS control", "Real-time Python processing"],
+      techStack: ["Python", "Computer Vision"],
+      githubUrl: "https://github.com/Jagadish-03S/GestureOS",
+      liveUrl: "",
+      challenges: "Reducing latency and false triggers during real-time gesture tracking."
     }
   ],
 
