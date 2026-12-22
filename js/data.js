@@ -29,6 +29,7 @@ window.PORTFOLIO_DATA = {
       name: "Programming Languages",
       items: [
         { name: "C", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" },
+        { name: "C++", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" },
         { name: "Python", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" },
         { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
         { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
@@ -43,6 +44,9 @@ window.PORTFOLIO_DATA = {
         { name: "HTML5", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
         { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
         { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+        { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+        { name: "Bootstrap", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" },
+        { name: "EJS", icon: "" },
         { name: "Responsive Web", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" }
       ]
     },
@@ -61,6 +65,7 @@ window.PORTFOLIO_DATA = {
       items: [
         { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
         { name: "PostgreSQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" },
+        { name: "Supabase", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" },
         { name: "SQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" }
       ]
     },
@@ -84,6 +89,7 @@ window.PORTFOLIO_DATA = {
         { name: "GitHub Pages", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" },
         { name: "Railway", icon: "" },
         { name: "Docker", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" },
+        { name: "Linux", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" },
         { name: "XAMPP", icon: "" },
         { name: "VMware", icon: "" }
       ]
@@ -258,7 +264,7 @@ window.PORTFOLIO_DATA = {
       category: "Web App",
       featured: false,
       status: "Completed",
-      shortDesc: "Interactive web music player and audio experience with smooth controls and modern dark UI.",
+      shortDesc: "A Python & JavaScript music-player project inspired by modern streaming interfaces.",
       problem: "Standard web audio players often feel clunky and lack visual polish.",
       solution: "Created a sleek, responsive audio interface with playlist management and real-time playback controls.",
       architecture: "Client-side JavaScript application utilizing the Web Audio / HTML5 Audio API.",
@@ -482,7 +488,7 @@ window.PORTFOLIO_DATA = {
       category: "Game / Interactive",
       featured: false,
       status: "Completed",
-      shortDesc: "Interactive 3D virtual campus exploration experience built with JavaScript.",
+      shortDesc: "Interactive 3D virtual campus experience inspired by Jain Institute of Technology, Davanagere.",
       problem: "Navigating a large campus can be difficult for new students and visitors.",
       solution: "Created a 3D virtual campus environment in the browser.",
       architecture: "Client-side 3D web application using JavaScript.",
@@ -626,11 +632,11 @@ window.PORTFOLIO_DATA = {
       category: "AI & ML",
       featured: false,
       status: "In Progress",
-      shortDesc: "Python-based AI assistant and automation project.",
+      shortDesc: "A personal Windows desktop assistant for voice and text interaction, automation, and AI.",
       problem: "Automating everyday developer and personal workflows with AI.",
-      solution: "Built a modular Python AI project for intelligent assistance.",
-      architecture: "Python AI application.",
-      features: ["AI-powered responses", "Python modular structure", "Extensible workflows"],
+      solution: "Built a modular Python desktop assistant for voice and text interaction.",
+      architecture: "Python AI desktop assistant application.",
+      features: ["Voice & text interaction", "Desktop automation", "Extensible AI workflows"],
       techStack: ["Python", "AI"],
       githubUrl: "https://github.com/Jagadish-03S/Jaggu_AI",
       liveUrl: "",
@@ -642,7 +648,7 @@ window.PORTFOLIO_DATA = {
       category: "AI & ML",
       featured: false,
       status: "In Progress",
-      shortDesc: "Python-based hand gesture recognition and OS control interface.",
+      shortDesc: "An experimental project exploring gesture-driven computer interaction and automation.",
       problem: "Interacting with desktop controls hands-free requires accurate real-time gesture tracking.",
       solution: "Built a Python gesture-control system for mapping hand movements to OS actions.",
       architecture: "Python computer vision & gesture mapping pipeline.",
@@ -651,6 +657,22 @@ window.PORTFOLIO_DATA = {
       githubUrl: "https://github.com/Jagadish-03S/GestureOS",
       liveUrl: "",
       challenges: "Reducing latency and false triggers during real-time gesture tracking."
+    },
+    {
+      id: "jagadish-github-io",
+      title: "Jagadish-03S.github.io",
+      category: "Web App",
+      featured: false,
+      status: "Completed",
+      shortDesc: "GitHub Pages personal landing site built with HTML, CSS, and JavaScript.",
+      problem: "Providing a lightweight, fast entry point on the root GitHub Pages domain.",
+      solution: "Published a clean static site on Jagadish-03S.github.io.",
+      architecture: "Static HTML, CSS, and JavaScript.",
+      features: ["Custom root domain hosting", "Lightweight static layout", "Responsive styling"],
+      techStack: ["HTML5", "CSS3", "JavaScript"],
+      githubUrl: "https://github.com/Jagadish-03S/Jagadish-03S.github.io",
+      liveUrl: "https://jagadish-03s.github.io/",
+      challenges: "Keeping load times fast and layouts responsive across devices."
     }
   ],
 

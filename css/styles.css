@@ -1930,3 +1930,84 @@ body {
   color: var(--text-muted);
   text-align: center;
 }
+
+
+/* GitHub Insights & Recent Public Activity */
+.gh-insights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.gh-insight-card {
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.gh-insight-card img {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  display: block;
+}
+
+.gh-activity-card {
+  padding: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.gh-activity-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.gh-activity-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.88rem;
+}
+
+.gh-activity-main {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.gh-activity-type {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.16rem 0.5rem;
+  border-radius: 6px;
+  background: rgba(56, 189, 248, 0.14);
+  color: var(--accent-blue);
+}
+
+.gh-activity-repo {
+  color: var(--text-primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.gh-activity-repo:hover {
+  color: var(--accent-cyan);
+}
+
+.gh-activity-date {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
