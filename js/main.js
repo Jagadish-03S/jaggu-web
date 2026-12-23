@@ -440,7 +440,7 @@ document.addEventListener("DOMContentLoaded", () => {
       canvas.height = H;
       const ctx = canvas.getContext("2d");
 
-      const renderCard = (img) => {
+      const renderCard = (img, qrImg) => {
         // Pearl-white gradient background
         const bg = ctx.createLinearGradient(0, 0, W, H);
         bg.addColorStop(0, "#ffffff");
@@ -475,9 +475,9 @@ document.addEventListener("DOMContentLoaded", () => {
         ctx.strokeRect(2, 2, W - 4, H - 4);
 
         // Circular portrait photo
-        const cx = 175;
-        const cy = 265;
-        const r = 108;
+        const cx = 170;
+        const cy = 250;
+        const r = 104;
         ctx.save();
         ctx.beginPath();
         ctx.arc(cx, cy, r + 6, 0, Math.PI * 2);
@@ -513,70 +513,107 @@ document.addEventListener("DOMContentLoaded", () => {
         ctx.strokeStyle = "rgba(15, 23, 42, 0.12)";
         ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.moveTo(336, 95);
-        ctx.lineTo(336, H - 95);
+        ctx.moveTo(324, 90);
+        ctx.lineTo(324, H - 90);
         ctx.stroke();
 
-        // Right side details
+        // Center details
         ctx.textAlign = "left";
-        const x0 = 384;
+        const x0 = 362;
         ctx.fillStyle = "#0f172a";
-        ctx.font = "800 48px Outfit, sans-serif";
-        ctx.fillText("Jagadish S", x0, 148);
+        ctx.font = "800 44px Outfit, sans-serif";
+        ctx.fillText("Jagadish S", x0, 146);
 
         ctx.fillStyle = "#0284c7";
-        ctx.font = "600 21px monospace";
-        ctx.fillText("Software Developer  |  CSE Student", x0, 188);
+        ctx.font = "600 19px monospace";
+        ctx.fillText("Software Developer  |  CSE Student", x0, 184);
 
         ctx.fillStyle = "#475569";
-        ctx.font = "500 19px sans-serif";
-        ctx.fillText("Jain Institute of Technology, Davanagere (2024–2028)", x0, 224);
+        ctx.font = "500 17px sans-serif";
+        ctx.fillText("Jain Institute of Technology, Davanagere (2024–2028)", x0, 218);
 
         // Thin horizontal divider
         ctx.strokeStyle = "rgba(2, 132, 199, 0.25)";
         ctx.lineWidth = 2;
         ctx.beginPath();
-        ctx.moveTo(x0, 250);
-        ctx.lineTo(W - 60, 250);
+        ctx.moveTo(x0, 242);
+        ctx.lineTo(830, 242);
         ctx.stroke();
 
         const rows = [
           ["Phone", "+91 9148858149"],
           ["Email", "sjagadish89772@gmail.com"],
           ["GitHub", "github.com/Jagadish-03S"],
-          ["LinkedIn", "linkedin.com/in/jagadish-s-05070a36a"],
-          ["Portfolio", "jagadish-03s.github.io/jaggu-web/"],
-          ["Location", "Davanagere, Karnataka, India"]
+          ["LinkedIn", "in/jagadish-s-05070a36a"],
+          ["Portfolio", "jagadish-03s.github.io/jaggu-web"],
+          ["Location", "Davanagere, Karnataka"]
         ];
-        let ry = 300;
+        let ry = 292;
         rows.forEach(([label, val]) => {
           ctx.fillStyle = "#0284c7";
-          ctx.font = "700 18px monospace";
+          ctx.font = "700 16px monospace";
           ctx.fillText(label, x0, ry);
           ctx.fillStyle = "#1e293b";
-          ctx.font = "500 19px sans-serif";
-          ctx.fillText(val, x0 + 132, ry);
-          ry += 41;
+          ctx.font = "500 17px sans-serif";
+          ctx.fillText(val, x0 + 108, ry);
+          ry += 40;
         });
 
+        // Right-side QR Code Box
+        if (qrImg && qrImg.complete && qrImg.naturalWidth > 0) {
+          const qrBoxX = 852;
+          const qrBoxY = 236;
+          const qrBoxW = 160;
+          const qrBoxH = 192;
+
+          ctx.fillStyle = "#ffffff";
+          ctx.strokeStyle = "rgba(15, 23, 42, 0.14)";
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.roundRect ? ctx.roundRect(qrBoxX, qrBoxY, qrBoxW, qrBoxH, 14) : ctx.rect(qrBoxX, qrBoxY, qrBoxW, qrBoxH);
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.drawImage(qrImg, qrBoxX + 14, qrBoxY + 14, 132, 132);
+
+          ctx.fillStyle = "#475569";
+          ctx.font = "600 14px monospace";
+          ctx.textAlign = "center";
+          ctx.fillText("Scan Portfolio", qrBoxX + qrBoxW / 2, qrBoxY + 172);
+        }
+
         // Bottom note
+        ctx.textAlign = "left";
         ctx.fillStyle = "#64748b";
         ctx.font = "500 15px monospace";
         ctx.fillText("CGPA: 8.4  •  Blood Group: O+  •  Open to Collaborate", x0, H - 36);
 
-        const link = document.createElement("a");
-        link.download = "Jagadish_S_Visiting_Card.png";
-        link.href = canvas.toDataURL("image/png");
-        document.body.appendChild(link);
-        link.click();
-        link.remove();
-        if (vcardStatus) vcardStatus.textContent = "Visiting card (Jagadish_S_Visiting_Card.png) downloaded!";
+        try {
+          const link = document.createElement("a");
+          link.download = "Jagadish_S_Visiting_Card.png";
+          link.href = canvas.toDataURL("image/png");
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          if (vcardStatus) vcardStatus.textContent = "Visiting card with QR code downloaded!";
+        } catch {
+          if (vcardStatus) vcardStatus.textContent = "Could not export PNG due to browser security restrictions.";
+        }
       };
 
-      const img = new Image();
-      img.onload = () => renderCard(img);
-      img.onerror = () => renderCard(null);
-      img.src = "assets/jagadish-portrait.jpg";
+      const loadImage = (src, useCors) => new Promise((resolve) => {
+        const image = new Image();
+        if (useCors) image.crossOrigin = "anonymous";
+        image.onload = () => resolve(image);
+        image.onerror = () => resolve(null);
+        image.src = src;
+      });
+
+      const qrUrl = "https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=https://jagadish-03s.github.io/jaggu-web/";
+      Promise.all([
+        loadImage("assets/jagadish-portrait.jpg", false),
+        loadImage(qrUrl, true)
+      ]).then(([photoImg, qrImg]) => renderCard(photoImg, qrImg));
     });
   }
 
