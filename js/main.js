@@ -427,19 +427,56 @@ document.addEventListener("DOMContentLoaded", () => {
       window.location.href = `mailto:${data.profile.email}?subject=${subject}&body=${body}`;
     });
   }
-  // Scroll-triggered visual motion for sections
-  if ("IntersectionObserver" in window) {
+  // Scroll-triggered visual motion for sections & staggered cards
+  const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if ("IntersectionObserver" in window && !prefersReduced) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("is-visible");
+          entry.target.classList.add("revealed");
         }
       });
-    }, { threshold: 0.12 });
+    }, { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
 
     document.querySelectorAll("main section[id]:not(#home)").forEach((sec) => {
       sec.classList.add("reveal-on-scroll");
       observer.observe(sec);
     });
+
+    const cardSelector = ".skill-category-card, .project-card, .hackathon-card, .research-card, .tool-card, .education-card, .cert-card, .gh-insight-card, .gh-repo-card";
+    const observeCards = () => {
+      document.querySelectorAll(cardSelector).forEach((card, idx) => {
+        if (card.dataset.revealBound) return;
+        card.dataset.revealBound = "1";
+        card.classList.add("reveal-item");
+        card.style.transitionDelay = `${(idx % 6) * 65}ms`;
+        observer.observe(card);
+      });
+    };
+    observeCards();
+
+    // Observe dynamically added cards (filters, GitHub repos)
+    const mo = new MutationObserver(() => observeCards());
+    mo.observe(document.body, { childList: true, subtree: true });
+  }
+
+  // Interactive 3D tilt hover on desktop cards
+  if (window.innerWidth >= 960 && !prefersReduced) {
+    document.addEventListener("mousemove", (e) => {
+      const card = e.target.closest(".project-card, .skill-category-card, .hackathon-card, .cert-card");
+      if (!card) return;
+      const rect = card.getBoundingClientRect();
+      const x = (e.clientX - rect.left) / rect.width - 0.5;
+      const y = (e.clientY - rect.top) / rect.height - 0.5;
+      card.style.transform = `perspective(900px) rotateY(${(x * 7).toFixed(2)}deg) rotateX(${(-y * 7).toFixed(2)}deg) translateY(-4px)`;
+    }, { passive: true });
+
+    document.addEventListener("mouseout", (e) => {
+      const card = e.target.closest(".project-card, .skill-category-card, .hackathon-card, .cert-card");
+      if (card && !card.contains(e.relatedTarget)) {
+        card.style.transform = "";
+      }
+    }, { passive: true });
   }
 });

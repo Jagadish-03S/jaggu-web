@@ -2303,3 +2303,198 @@ body {
     animation: none !important;
   }
 }
+
+
+/* ==========================================================================
+   ENHANCED MOTION: PARTICLE NETWORK, SHIMMER, REVEALS & 3D TILT
+   ========================================================================== */
+
+#bg-particles-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+  pointer-events: none;
+}
+
+/* Gently shifting white pearl gradient background */
+body {
+  background: linear-gradient(-45deg, #ffffff, #f2f6fc, #e9f1fb, #f6f2ff, #ffffff);
+  background-size: 400% 400%;
+  animation: gradientFlow 18s ease infinite;
+}
+
+@keyframes gradientFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Extra floating blobs, rings, dots & code badges */
+.blob-4 {
+  width: 180px;
+  height: 180px;
+  top: 72%;
+  right: 12%;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.94), rgba(207, 250, 254, 0.5));
+  animation: floatDrift2 19s ease-in-out infinite -5s;
+}
+
+.ring-3 {
+  width: 96px;
+  height: 96px;
+  top: 56%;
+  left: 42%;
+  border-color: rgba(8, 145, 178, 0.16);
+  animation: floatOrbit 18s linear infinite -4s;
+}
+
+.dot-5 { width: 14px; height: 14px; top: 44%; left: 14%; animation: floatRise 13s ease-in-out infinite -3s; }
+.dot-6 { width: 11px; height: 11px; top: 82%; right: 34%; animation: floatRise 15s ease-in-out infinite -8s; }
+
+.float-code-bg {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  color: rgba(2, 132, 199, 0.22);
+  background: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(2, 132, 199, 0.12);
+  border-radius: 10px;
+  padding: 0.35rem 0.65rem;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.04);
+  backdrop-filter: blur(6px);
+  animation: codeFloat 14s ease-in-out infinite;
+}
+
+.code-1 { top: 14%; left: 16%; animation-duration: 13s; }
+.code-2 { top: 28%; right: 10%; color: rgba(109, 40, 217, 0.24); border-color: rgba(109, 40, 217, 0.14); animation-duration: 16s; animation-delay: -3s; }
+.code-3 { top: 52%; left: 6%; animation-duration: 15s; animation-delay: -6s; }
+.code-4 { top: 68%; right: 20%; color: rgba(8, 145, 178, 0.24); border-color: rgba(8, 145, 178, 0.14); animation-duration: 17s; animation-delay: -2s; }
+.code-5 { bottom: 16%; left: 28%; color: rgba(109, 40, 217, 0.22); animation-duration: 14s; animation-delay: -5s; }
+.code-6 { top: 40%; right: 26%; animation-duration: 18s; animation-delay: -8s; }
+.code-7 { bottom: 26%; right: 8%; animation-duration: 15s; animation-delay: -1s; }
+
+@keyframes codeFloat {
+  0%, 100% { transform: translateY(0) rotate(-3deg); opacity: 0.65; }
+  25% { transform: translateY(-20px) translateX(10px) rotate(2deg); opacity: 0.95; }
+  50% { transform: translateY(-10px) translateX(-12px) rotate(-1deg); opacity: 0.75; }
+  75% { transform: translateY(-28px) translateX(6px) rotate(4deg); opacity: 0.95; }
+}
+
+/* Pulse ring on availability dot */
+.pulse-dot {
+  position: relative;
+}
+
+.pulse-dot::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid #22c55e;
+  animation: pulseRing 2s ease-out infinite;
+}
+
+@keyframes pulseRing {
+  0% { transform: scale(0.8); opacity: 0.9; }
+  100% { transform: scale(2.1); opacity: 0; }
+}
+
+/* Animated gradient text shimmer */
+.text-gradient {
+  background: linear-gradient(90deg, #0284c7, #6d28d9, #0891b2, #0284c7);
+  background-size: 300% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textShimmer 5s linear infinite;
+}
+
+@keyframes textShimmer {
+  to { background-position: 300% center; }
+}
+
+/* Subtle glossy sheen hover on glass cards */
+.glass-card {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.35s ease;
+}
+
+.glass-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: skewX(-20deg);
+  pointer-events: none;
+  transition: left 0.65s ease;
+  z-index: 1;
+}
+
+.glass-card:hover::before {
+  left: 140%;
+}
+
+/* Keep flip card overflow visible for 3D flip */
+.id-flip-back.glass-card,
+.hero-photo-frame.glass-card,
+.photo-frame.glass-card {
+  overflow: hidden;
+}
+
+/* Scroll-triggered entrance reveal */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(28px) scale(0.98);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-item.revealed {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Gentle floating idle motion for hero photo */
+.hero-flip-card {
+  animation: heroFloat 6s ease-in-out infinite;
+}
+
+.hero-flip-card:hover,
+.hero-flip-card.flipped {
+  animation-play-state: paused;
+}
+
+@keyframes heroFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@media (max-width: 768px) {
+  .float-code-bg {
+    font-size: 0.78rem;
+    padding: 0.25rem 0.5rem;
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .text-gradient,
+  .hero-flip-card,
+  .float-code-bg,
+  .pulse-dot::after,
+  #bg-particles-canvas {
+    animation: none !important;
+  }
+  .reveal-item {
+    opacity: 1;
+    transform: none;
+  }
+}
