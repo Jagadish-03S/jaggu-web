@@ -23,11 +23,11 @@ window.PORTFOLIO_DATA = {
       username: "__jagadish__03",
       displayName: "Jagadish S",
       profileUrl: "https://www.instagram.com/__jagadish__03/",
-      avatar: "assets/jagadish-portrait.jpg",
+      avatar: "assets/instagram-dp.png",
       bio: "Computer Science Engineering Student | Software Developer\nLearn. Build. Innovate. Repeat.",
-      posts: "—",
-      followers: "—",
-      following: "—"
+      posts: "12",
+      followers: "513",
+      following: "531"
     },
     x: "https://x.com/JagadishS527550",
     portfolioUrl: "https://jagadish-03s.github.io/"
