@@ -2937,3 +2937,42 @@ body {
   transform: scale(1.08);
   box-shadow: 0 6px 16px rgba(2, 132, 199, 0.28);
 }
+
+
+/* ==========================================================================
+   FIX: KEEP FLIP CARD BACKSIDE OVERLAID IN PLACE (NO DROPPING DOWN)
+   ========================================================================== */
+
+.id-flip-inner {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  transform-style: preserve-3d;
+  -webkit-transform-style: preserve-3d;
+}
+
+.id-flip-inner .id-flip-front.glass-card {
+  position: relative !important;
+  grid-area: 1 / 1;
+  width: 100%;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(0deg);
+}
+
+.id-flip-inner .id-flip-back.glass-card {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  transform: rotateY(180deg) !important;
+  overflow-y: auto;
+}
+
+.id-flip-inner .id-flip-front.glass-card::before,
+.id-flip-inner .id-flip-back.glass-card::before {
+  display: none;
+}
