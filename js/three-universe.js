@@ -18,7 +18,7 @@
 
   try {
     scene = new THREE.Scene();
-    scene.fog = new THREE.FogExp2(0x050811, 0.035);
+    scene.fog = new THREE.FogExp2(0xf8fafc, 0.028);
 
     camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 150);
     camera.position.set(0, 0, 12);
@@ -54,13 +54,15 @@
         float wave2 = sin(dist * 10.0 - uTime * 0.6) * 0.5;
         float metal = smoothstep(-0.4, 0.8, wave1 + wave2);
 
-        vec3 deepBlack = vec3(0.018, 0.028, 0.065);
-        vec3 electricBlue = vec3(0.05, 0.28, 0.52);
-        vec3 violetGlow = vec3(0.24, 0.10, 0.48);
+        vec3 pureWhite = vec3(1.0, 1.0, 1.0);
+        vec3 pearlWhite = vec3(0.945, 0.965, 0.99);
+        vec3 iceTint = vec3(0.89, 0.935, 0.985);
+        vec3 lavenderTint = vec3(0.935, 0.915, 0.985);
 
-        vec3 col = mix(deepBlack, electricBlue, metal * 0.26);
-        col = mix(col, violetGlow, smoothstep(0.3, 1.0, wave2 + 0.3) * 0.22);
-        gl_FragColor = vec4(col, 0.88);
+        vec3 col = mix(pureWhite, pearlWhite, metal * 0.65);
+        col = mix(col, iceTint, smoothstep(0.15, 0.9, wave1 + 0.35) * 0.45);
+        col = mix(col, lavenderTint, smoothstep(0.3, 1.0, wave2 + 0.3) * 0.38);
+        gl_FragColor = vec4(col, 0.92);
       }
     `;
 
@@ -88,9 +90,9 @@
     const positions = new Float32Array(particleCount * 3);
     const colors = new Float32Array(particleCount * 3);
 
-    const cBlue = new THREE.Color(0x38bdf8);
-    const cViolet = new THREE.Color(0x8b5cf6);
-    const cCyan = new THREE.Color(0x22d3ee);
+    const cBlue = new THREE.Color(0x7dd3fc);
+    const cViolet = new THREE.Color(0xc4b5fd);
+    const cSlate = new THREE.Color(0xcbd5e1);
 
     for (let i = 0; i < particleCount; i++) {
       const i3 = i * 3;
@@ -100,7 +102,7 @@
       positions[i3 + 1] = Math.sin(angle) * radius;
       positions[i3 + 2] = (Math.random() - 0.5) * 90;
 
-      const pick = i % 3 === 0 ? cBlue : (i % 3 === 1 ? cViolet : cCyan);
+      const pick = i % 3 === 0 ? cBlue : (i % 3 === 1 ? cViolet : cSlate);
       colors[i3] = pick.r;
       colors[i3 + 1] = pick.g;
       colors[i3 + 2] = pick.b;
@@ -110,11 +112,11 @@
     pGeo.setAttribute("color", new THREE.BufferAttribute(colors, 3));
 
     const pMat = new THREE.PointsMaterial({
-      size: isMobile ? 0.09 : 0.075,
+      size: isMobile ? 0.12 : 0.10,
       vertexColors: true,
       transparent: true,
-      opacity: 0.72,
-      blending: THREE.AdditiveBlending,
+      opacity: 0.55,
+      blending: THREE.NormalBlending,
       depthWrite: false
     });
 
