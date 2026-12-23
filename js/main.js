@@ -394,6 +394,192 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  // ============================================================
+  // DIGITAL VISITING CARD (PNG DOWNLOAD + VCARD .VCF DOWNLOAD)
+  // ============================================================
+  const vcardPngBtn = document.getElementById("download-vcard-png");
+  const vcardVcfBtn = document.getElementById("download-vcard-vcf");
+  const vcardStatus = document.getElementById("vcard-status");
+
+  if (vcardVcfBtn) {
+    vcardVcfBtn.addEventListener("click", () => {
+      const vcf = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:S;Jagadish;;;",
+        "FN:Jagadish S",
+        "ORG:Jain Institute of Technology, Davanagere",
+        "TITLE:Software Developer | CSE Student (2024-2028)",
+        "TEL;TYPE=CELL:+919148858149",
+        "EMAIL:sjagadish89772@gmail.com",
+        "URL:https://jagadish-03s.github.io/jaggu-web/",
+        "ADR;TYPE=HOME:;;Davanagere;Karnataka;;India",
+        "NOTE:GitHub: https://github.com/Jagadish-03S | LinkedIn: https://www.linkedin.com/in/jagadish-s-05070a36a | CGPA: 8.4",
+        "END:VCARD"
+      ].join("\r\n");
+
+      const blob = new Blob([vcf], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Jagadish_S.vcf";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+      if (vcardStatus) vcardStatus.textContent = "Contact card (Jagadish_S.vcf) downloaded!";
+    });
+  }
+
+  if (vcardPngBtn) {
+    vcardPngBtn.addEventListener("click", () => {
+      const canvas = document.createElement("canvas");
+      const W = 1050;
+      const H = 600;
+      canvas.width = W;
+      canvas.height = H;
+      const ctx = canvas.getContext("2d");
+
+      const renderCard = (img) => {
+        // Pearl-white gradient background
+        const bg = ctx.createLinearGradient(0, 0, W, H);
+        bg.addColorStop(0, "#ffffff");
+        bg.addColorStop(0.55, "#f4f7fc");
+        bg.addColorStop(1, "#eaefff");
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+
+        // Soft decorative orbs
+        const orb1 = ctx.createRadialGradient(W - 90, 90, 10, W - 90, 90, 260);
+        orb1.addColorStop(0, "rgba(2, 132, 199, 0.14)");
+        orb1.addColorStop(1, "rgba(2, 132, 199, 0)");
+        ctx.fillStyle = orb1;
+        ctx.fillRect(0, 0, W, H);
+
+        const orb2 = ctx.createRadialGradient(140, H - 80, 10, 140, H - 80, 220);
+        orb2.addColorStop(0, "rgba(109, 40, 217, 0.11)");
+        orb2.addColorStop(1, "rgba(109, 40, 217, 0)");
+        ctx.fillStyle = orb2;
+        ctx.fillRect(0, 0, W, H);
+
+        // Top gradient accent bar
+        const bar = ctx.createLinearGradient(0, 0, W, 0);
+        bar.addColorStop(0, "#0284c7");
+        bar.addColorStop(1, "#6d28d9");
+        ctx.fillStyle = bar;
+        ctx.fillRect(0, 0, W, 14);
+
+        // Outer border
+        ctx.strokeStyle = "rgba(2, 132, 199, 0.28)";
+        ctx.lineWidth = 3;
+        ctx.strokeRect(2, 2, W - 4, H - 4);
+
+        // Circular portrait photo
+        const cx = 175;
+        const cy = 265;
+        const r = 108;
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(cx, cy, r + 6, 0, Math.PI * 2);
+        ctx.fillStyle = bar;
+        ctx.fill();
+        ctx.restore();
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.clip();
+        if (img && img.complete && img.naturalWidth > 0) {
+          const scale = Math.max((r * 2) / img.naturalWidth, (r * 2) / img.naturalHeight);
+          const sw = img.naturalWidth * scale;
+          const sh = img.naturalHeight * scale;
+          ctx.drawImage(img, cx - sw / 2, cy - r - (sh - r * 2) * 0.12, sw, sh);
+        } else {
+          ctx.fillStyle = "#e2e8f0";
+          ctx.fillRect(cx - r, cy - r, r * 2, r * 2);
+        }
+        ctx.restore();
+
+        // Brand under photo
+        ctx.fillStyle = "#0f172a";
+        ctx.font = "800 24px Outfit, sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText("JAGADISH.DEV", cx, cy + r + 52);
+        ctx.fillStyle = "#0284c7";
+        ctx.font = "500 15px monospace";
+        ctx.fillText("Learn. Build. Innovate.", cx, cy + r + 80);
+
+        // Vertical divider
+        ctx.strokeStyle = "rgba(15, 23, 42, 0.12)";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(336, 95);
+        ctx.lineTo(336, H - 95);
+        ctx.stroke();
+
+        // Right side details
+        ctx.textAlign = "left";
+        const x0 = 384;
+        ctx.fillStyle = "#0f172a";
+        ctx.font = "800 48px Outfit, sans-serif";
+        ctx.fillText("Jagadish S", x0, 148);
+
+        ctx.fillStyle = "#0284c7";
+        ctx.font = "600 21px monospace";
+        ctx.fillText("Software Developer  |  CSE Student", x0, 188);
+
+        ctx.fillStyle = "#475569";
+        ctx.font = "500 19px sans-serif";
+        ctx.fillText("Jain Institute of Technology, Davanagere (2024–2028)", x0, 224);
+
+        // Thin horizontal divider
+        ctx.strokeStyle = "rgba(2, 132, 199, 0.25)";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(x0, 250);
+        ctx.lineTo(W - 60, 250);
+        ctx.stroke();
+
+        const rows = [
+          ["Phone", "+91 9148858149"],
+          ["Email", "sjagadish89772@gmail.com"],
+          ["GitHub", "github.com/Jagadish-03S"],
+          ["LinkedIn", "linkedin.com/in/jagadish-s-05070a36a"],
+          ["Portfolio", "jagadish-03s.github.io/jaggu-web/"],
+          ["Location", "Davanagere, Karnataka, India"]
+        ];
+        let ry = 300;
+        rows.forEach(([label, val]) => {
+          ctx.fillStyle = "#0284c7";
+          ctx.font = "700 18px monospace";
+          ctx.fillText(label, x0, ry);
+          ctx.fillStyle = "#1e293b";
+          ctx.font = "500 19px sans-serif";
+          ctx.fillText(val, x0 + 132, ry);
+          ry += 41;
+        });
+
+        // Bottom note
+        ctx.fillStyle = "#64748b";
+        ctx.font = "500 15px monospace";
+        ctx.fillText("CGPA: 8.4  •  Blood Group: O+  •  Open to Collaborate", x0, H - 36);
+
+        const link = document.createElement("a");
+        link.download = "Jagadish_S_Visiting_Card.png";
+        link.href = canvas.toDataURL("image/png");
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        if (vcardStatus) vcardStatus.textContent = "Visiting card (Jagadish_S_Visiting_Card.png) downloaded!";
+      };
+
+      const img = new Image();
+      img.onload = () => renderCard(img);
+      img.onerror = () => renderCard(null);
+      img.src = "assets/jagadish-portrait.jpg";
+    });
+  }
+
   // Contact Form (validated, opens user's email client with prefilled subject & body)
   const contactForm = document.getElementById("contact-form");
   const contactStatus = document.getElementById("contact-form-status");

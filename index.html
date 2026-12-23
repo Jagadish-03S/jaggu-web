@@ -49,7 +49,7 @@
   <!-- Custom JS Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%230284c7'/><stop offset='100%25' stop-color='%236d28d9'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='%23ffffff'/><rect x='4' y='4' width='92' height='92' rx='18' fill='none' stroke='url(%23g)' stroke-width='4'/><text x='50' y='66' font-family='sans-serif' font-size='48' font-weight='800' fill='url(%23g)' text-anchor='middle'>JS</text></svg>" />
 
-  <link rel="stylesheet" href="css/styles.css?v=20261223g" />
+  <link rel="stylesheet" href="css/styles.css?v=20261223h" />
 </head>
 <body>
   <!-- Continuous 3D Universe Canvas (White Gradient Shader + Floating Particles) -->
@@ -599,6 +599,57 @@
         </div>
       </div>
     </section>
+
+    <!-- 13B. DIGITAL VISITING CARD -->
+    <section id="visiting-card" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">13 // DIGITAL BUSINESS CARD</span>
+          <h2 class="section-title">Visiting Card</h2>
+          <p class="section-subtitle">Download my digital visiting card as an image or save my contact directly to your phone.</p>
+        </div>
+
+        <div class="vcard-showcase">
+          <article class="visiting-card glass-card" id="visiting-card-preview">
+            <div class="vcard-accent-bar" aria-hidden="true"></div>
+            <div class="vcard-inner">
+              <div class="vcard-left">
+                <img src="assets/jagadish-portrait.jpg" alt="Jagadish S" class="vcard-avatar" />
+                <span class="vcard-brand">JAGADISH<span class="brand-dot">.DEV</span></span>
+              </div>
+
+              <div class="vcard-center">
+                <h3>Jagadish S</h3>
+                <p class="vcard-role">Software Developer • CSE Student</p>
+                <p class="vcard-college">Jain Institute of Technology, Davanagere (2024–2028)</p>
+
+                <ul class="vcard-details">
+                  <li><strong>Phone:</strong> <a href="tel:+919148858149">+91 9148858149</a></li>
+                  <li><strong>Email:</strong> <a href="mailto:sjagadish89772@gmail.com">sjagadish89772@gmail.com</a></li>
+                  <li><strong>GitHub:</strong> <a href="https://github.com/Jagadish-03S" target="_blank" rel="noopener noreferrer">github.com/Jagadish-03S</a></li>
+                  <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jagadish-s-05070a36a" target="_blank" rel="noopener noreferrer">in/jagadish-s-05070a36a</a></li>
+                  <li><strong>Location:</strong> Davanagere, Karnataka</li>
+                  <li><strong>Portfolio:</strong> <a href="https://jagadish-03s.github.io/jaggu-web/" target="_blank" rel="noopener noreferrer">jagadish-03s.github.io/jaggu-web</a></li>
+                </ul>
+              </div>
+
+              <div class="vcard-right">
+                <div class="vcard-qr-box">
+                  <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=https://jagadish-03s.github.io/jaggu-web/" alt="QR code to Jagadish.dev portfolio" class="vcard-qr" loading="lazy" />
+                  <span>Scan Portfolio</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <div class="vcard-actions">
+            <button type="button" id="download-vcard-png" class="btn btn-primary">Download Visiting Card (PNG) ↓</button>
+            <button type="button" id="download-vcard-vcf" class="btn btn-secondary">Save Contact (.vcf) ↓</button>
+          </div>
+          <p id="vcard-status" class="form-status info" role="status" aria-live="polite" style="text-align: center; margin-top: 0.6rem;"></p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- 14. FOOTER -->
@@ -640,6 +691,6 @@
   <script src="js/bg-particles.js?v=20261223c" defer></script>
   <script src="js/three-hero.js?v=20261223c" defer></script>
   <script src="js/github.js?v=20261223c" defer></script>
-  <script src="js/main.js?v=20261223c" defer></script>
+  <script src="js/main.js?v=20261223h" defer></script>
 </body>
 </html>
