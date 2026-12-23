@@ -427,143 +427,74 @@ document.addEventListener("DOMContentLoaded", () => {
       window.location.href = `mailto:${data.profile.email}?subject=${subject}&body=${body}`;
     });
   }
-  // ============================================================
-  // ROADMAP REVEAL THEME (UNIQUE CINEMATIC REVEAL PER SECTION)
-  // ============================================================
+  // Scroll-triggered cinematic one-after-another reveals for sections & cards
   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const roadmapSections = [
-    { id: "home", label: "00 Home" },
-    { id: "about", label: "01 About" },
-    { id: "skills", label: "02 Skills" },
-    { id: "featured-projects", label: "03 Featured" },
-    { id: "projects", label: "04 Projects" },
-    { id: "achievements", label: "05 Hackathons" },
-    { id: "research", label: "06 Research" },
-    { id: "tools", label: "07 Tools" },
-    { id: "github", label: "08 GitHub" },
-    { id: "education", label: "09 Education" },
-    { id: "certifications", label: "10 Certs" },
-    { id: "resume", label: "11 Resume" },
-    { id: "contact", label: "12 Contact" }
-  ].filter((s) => document.getElementById(s.id));
-
-  // Build floating vertical roadmap progress rail
-  if (roadmapSections.length && !prefersReduced) {
-    const rail = document.createElement("nav");
-    rail.className = "roadmap-rail";
-    rail.setAttribute("aria-label", "Portfolio Roadmap");
-    const fill = document.createElement("div");
-    fill.className = "roadmap-rail-fill";
-    rail.appendChild(fill);
-
-    const nodes = roadmapSections.map((s) => {
-      const a = document.createElement("a");
-      a.href = `#${s.id}`;
-      a.className = "roadmap-node";
-      a.setAttribute("data-label", s.label);
-      a.setAttribute("aria-label", s.label);
-      rail.appendChild(a);
-      return { id: s.id, el: a };
-    });
-    document.body.appendChild(rail);
-
-    const updateRoadmap = () => {
-      const scrollTop = window.scrollY;
-      const docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      fill.style.height = `${Math.min(100, (scrollTop / docHeight) * 100)}%`;
-
-      let activeIdx = 0;
-      nodes.forEach((n, i) => {
-        const sec = document.getElementById(n.id);
-        if (sec && scrollTop >= sec.offsetTop - 220) activeIdx = i;
-      });
-      nodes.forEach((n, i) => {
-        n.el.classList.toggle("active", i === activeIdx);
-        n.el.classList.toggle("passed", i < activeIdx);
-      });
-    };
-    window.addEventListener("scroll", updateRoadmap, { passive: true });
-    updateRoadmap();
-  }
-
-  // Unique cinematic reveal variant assigned to each section
-  const sectionRevealMap = {
-    about: () => [
-      [".about-photo-col", "rm-slide-left"],
-      [".about-bio", "rm-slide-right"],
-      [".journey-timeline", "rm-glide-up"]
-    ],
-    skills: () => [[".skill-category-card", "rm-pop-zoom"]],
-    "featured-projects": () => [[".project-card", "rm-tilt-flip"]],
-    projects: () => [[".project-card", "rm-glide-up"]],
-    achievements: () => [[".hackathon-card", "rm-alternating"]],
-    research: () => [[".research-card", "rm-clip-wipe"]],
-    tools: () => [[".tool-card", "rm-scale-rotate"]],
-    github: () => [
-      [".gh-profile-card", "rm-drop-settle"],
-      [".gh-contributions", "rm-clip-wipe"],
-      [".gh-insight-card", "rm-pop-zoom"],
-      [".gh-activity-card", "rm-glide-up"],
-      [".gh-repo-card", "rm-scale-rotate"]
-    ],
-    education: () => [[".education-card", "rm-slide-left"]],
-    certifications: () => [[".cert-card", "rm-zoom-blur"]],
-    resume: () => [[".resume-card", "rm-curtain-up"]],
-    contact: () => [
-      [".contact-info", "rm-slide-left"],
-      [".contact-form", "rm-slide-right"]
-    ]
-  };
-
   if ("IntersectionObserver" in window && !prefersReduced) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible", "cin-visible", "revealed", "rm-in");
+          entry.target.classList.add("is-visible", "cin-visible", "revealed");
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.04, rootMargin: "0px 0px -15px 0px" });
+    }, { threshold: 0.04, rootMargin: "0px 0px -20px 0px" });
 
-    // Stagger section headers with a slide-from-roadmap-line reveal
+    // Stagger section headers (kicker -> title -> subtitle)
     document.querySelectorAll("main section[id]:not(#home) .section-header").forEach((header) => {
       Array.from(header.children).forEach((el, idx) => {
-        el.classList.add("rm-anim", "rm-slide-left");
+        el.classList.add("cin-reveal");
         el.style.transitionDelay = `${idx * 95}ms`;
         observer.observe(el);
       });
     });
 
-    const observeRoadmapItems = () => {
-      Object.entries(sectionRevealMap).forEach(([secId, getRules]) => {
-        const sec = document.getElementById(secId);
-        if (!sec) return;
-        getRules().forEach(([selector, animClass]) => {
-          sec.querySelectorAll(selector).forEach((el, idx) => {
-            if (el.dataset.rmBound) return;
-            el.dataset.rmBound = "1";
-            const chosen = animClass === "rm-alternating"
-              ? (idx % 2 === 0 ? "rm-slide-left" : "rm-slide-right")
-              : animClass;
-            el.classList.add("rm-anim", chosen);
-            el.style.transitionDelay = `${Math.min(idx * 95, 570)}ms`;
-            observer.observe(el);
-          });
-        });
+    const cardSelector = [
+      ".about-photo-col",
+      ".about-bio",
+      ".journey-timeline",
+      ".skill-category-card",
+      ".project-card",
+      ".hackathon-card",
+      ".research-card",
+      ".tool-card",
+      ".gh-profile-card",
+      ".gh-contributions",
+      ".gh-insight-card",
+      ".gh-activity-card",
+      ".gh-repo-card",
+      ".education-card",
+      ".cert-card",
+      ".resume-card",
+      ".contact-info",
+      ".contact-form"
+    ].join(", ");
+
+    const observeCards = () => {
+      // Group stagger delay relative to parent container so every row opens one after another
+      const parentCounts = new WeakMap();
+      document.querySelectorAll(cardSelector).forEach((card) => {
+        if (card.dataset.revealBound) return;
+        card.dataset.revealBound = "1";
+        const parent = card.parentElement || document.body;
+        const idx = parentCounts.get(parent) || 0;
+        parentCounts.set(parent, idx + 1);
+        card.classList.add("reveal-item");
+        card.style.transitionDelay = `${Math.min(idx * 85, 510)}ms`;
+        observer.observe(card);
       });
     };
-    observeRoadmapItems();
+    observeCards();
 
     // Observe dynamically rendered cards (filters, GitHub repos)
-    const mo = new MutationObserver(() => observeRoadmapItems());
+    const mo = new MutationObserver(() => observeCards());
     mo.observe(document.body, { childList: true, subtree: true });
 
-    // Safety check so items already in view on load reveal immediately
+    // Safety check so items already in view on initial load reveal immediately
     requestAnimationFrame(() => {
       const vh = window.innerHeight || document.documentElement.clientHeight;
-      document.querySelectorAll(".rm-anim").forEach((el) => {
+      document.querySelectorAll(".cin-reveal, .reveal-item").forEach((el) => {
         if (el.getBoundingClientRect().top < vh * 0.96) {
-          el.classList.add("is-visible", "cin-visible", "revealed", "rm-in");
+          el.classList.add("is-visible", "cin-visible", "revealed");
         }
       });
     });
