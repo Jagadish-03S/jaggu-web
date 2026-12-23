@@ -427,38 +427,77 @@ document.addEventListener("DOMContentLoaded", () => {
       window.location.href = `mailto:${data.profile.email}?subject=${subject}&body=${body}`;
     });
   }
-  // Scroll-triggered visual motion for sections & staggered cards
+  // Scroll-triggered cinematic one-after-another reveals for sections & cards
   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if ("IntersectionObserver" in window && !prefersReduced) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible");
-          entry.target.classList.add("revealed");
+          entry.target.classList.add("is-visible", "cin-visible", "revealed");
+          observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
+    }, { threshold: 0.04, rootMargin: "0px 0px -20px 0px" });
 
-    document.querySelectorAll("main section[id]:not(#home)").forEach((sec) => {
-      sec.classList.add("reveal-on-scroll");
-      observer.observe(sec);
+    // Stagger section headers (kicker -> title -> subtitle)
+    document.querySelectorAll("main section[id]:not(#home) .section-header").forEach((header) => {
+      Array.from(header.children).forEach((el, idx) => {
+        el.classList.add("cin-reveal");
+        el.style.transitionDelay = `${idx * 95}ms`;
+        observer.observe(el);
+      });
     });
 
-    const cardSelector = ".skill-category-card, .project-card, .hackathon-card, .research-card, .tool-card, .education-card, .cert-card, .gh-insight-card, .gh-repo-card";
+    const cardSelector = [
+      ".about-photo-col",
+      ".about-bio",
+      ".journey-timeline",
+      ".skill-category-card",
+      ".project-card",
+      ".hackathon-card",
+      ".research-card",
+      ".tool-card",
+      ".gh-profile-card",
+      ".gh-contributions",
+      ".gh-insight-card",
+      ".gh-activity-card",
+      ".gh-repo-card",
+      ".education-card",
+      ".cert-card",
+      ".resume-card",
+      ".contact-info",
+      ".contact-form"
+    ].join(", ");
+
     const observeCards = () => {
-      document.querySelectorAll(cardSelector).forEach((card, idx) => {
+      // Group stagger delay relative to parent container so every row opens one after another
+      const parentCounts = new WeakMap();
+      document.querySelectorAll(cardSelector).forEach((card) => {
         if (card.dataset.revealBound) return;
         card.dataset.revealBound = "1";
+        const parent = card.parentElement || document.body;
+        const idx = parentCounts.get(parent) || 0;
+        parentCounts.set(parent, idx + 1);
         card.classList.add("reveal-item");
-        card.style.transitionDelay = `${(idx % 6) * 65}ms`;
+        card.style.transitionDelay = `${Math.min(idx * 85, 510)}ms`;
         observer.observe(card);
       });
     };
     observeCards();
 
-    // Observe dynamically added cards (filters, GitHub repos)
+    // Observe dynamically rendered cards (filters, GitHub repos)
     const mo = new MutationObserver(() => observeCards());
     mo.observe(document.body, { childList: true, subtree: true });
+
+    // Safety check so items already in view on initial load reveal immediately
+    requestAnimationFrame(() => {
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      document.querySelectorAll(".cin-reveal, .reveal-item").forEach((el) => {
+        if (el.getBoundingClientRect().top < vh * 0.96) {
+          el.classList.add("is-visible", "cin-visible", "revealed");
+        }
+      });
+    });
   }
 
   // Interactive 3D tilt hover on desktop cards

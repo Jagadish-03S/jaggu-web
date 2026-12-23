@@ -2498,3 +2498,205 @@ body {
     transform: none;
   }
 }
+
+
+/* ==========================================================================
+   CINEMATIC SEQUENTIAL REVEALS + AUTHENTIC GITHUB CONTRIBUTION GRAPH
+   ========================================================================== */
+
+/* 1. Hero sequential cinematic entrance */
+@keyframes cinematicHeroIn {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.97);
+    filter: blur(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    filter: blur(0);
+  }
+}
+
+.hero-content > *,
+.hero-visual {
+  opacity: 0;
+  animation: cinematicHeroIn 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero-content .availability-badge { animation-delay: 0.08s; }
+.hero-content .hero-greeting      { animation-delay: 0.22s; }
+.hero-content .hero-title         { animation-delay: 0.36s; }
+.hero-content .hero-role          { animation-delay: 0.50s; }
+.hero-content .hero-desc          { animation-delay: 0.64s; }
+.hero-content .hero-actions       { animation-delay: 0.78s; }
+.hero-content .hero-tagline-bar   { animation-delay: 0.92s; }
+.hero-visual                      { animation-delay: 0.45s; }
+
+/* 2. Sequential cinematic section & card reveal */
+.cin-reveal {
+  opacity: 0;
+  transform: translateY(34px) scale(0.965);
+  filter: blur(4px);
+  transition:
+    opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.cin-reveal.cin-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+/* Override older .reveal-item opacity block so both systems harmonize */
+.reveal-item {
+  opacity: 0;
+  transform: translateY(32px) scale(0.965);
+  filter: blur(3px);
+  transition:
+    opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.3s ease,
+    border-color 0.25s ease;
+}
+
+.reveal-item.revealed {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  filter: blur(0);
+}
+
+/* 3. Authentic GitHub.com Contribution Graph Styling */
+.gh-github-style {
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+}
+
+.gh-github-style .gh-contrib-header h3 {
+  color: #1f2328;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.gh-heatmap-box {
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  padding: 1rem 1.15rem 0.85rem;
+  background: #ffffff;
+}
+
+.gh-heatmap-box .gh-chart-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 0.4rem;
+}
+
+.gh-heatmap-box .gh-chart-wrap img {
+  width: 100%;
+  min-width: 680px;
+  height: auto;
+  display: block;
+}
+
+.gh-heatmap-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.65rem;
+  padding-top: 0.5rem;
+  font-size: 0.78rem;
+  color: #656d76;
+}
+
+.gh-heatmap-link {
+  color: #0969da;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.gh-heatmap-link:hover {
+  text-decoration: underline;
+}
+
+.gh-legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.75rem;
+  color: #656d76;
+}
+
+.gh-swatch {
+  width: 11px;
+  height: 11px;
+  border-radius: 2px;
+  display: inline-block;
+  border: 1px solid rgba(27, 31, 36, 0.06);
+}
+
+.gh-l0 { background: #ebedf0; }
+.gh-l1 { background: #9be9a8; }
+.gh-l2 { background: #40c463; }
+.gh-l3 { background: #30a14e; }
+.gh-l4 { background: #216e39; }
+
+/* 4. Smooth Laptop & Phone UI/UX Polish */
+@media (max-width: 768px) {
+  .section {
+    padding: 3.75rem 0;
+  }
+
+  .container {
+    padding: 0 1.1rem;
+  }
+
+  .section-header {
+    margin-bottom: 2rem;
+  }
+
+  .hero-section {
+    min-height: auto;
+    padding: 2.5rem 0 3rem;
+  }
+
+  .hero-actions .btn {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .gh-heatmap-box {
+    padding: 0.75rem;
+  }
+
+  .gh-heatmap-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cin-reveal,
+  .reveal-item {
+    transform: translateY(22px) scale(0.98);
+    filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-content > *,
+  .hero-visual,
+  .cin-reveal,
+  .reveal-item {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
