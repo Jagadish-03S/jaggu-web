@@ -3039,3 +3039,167 @@ body {
     animation: none !important;
   }
 }
+
+
+/* ==========================================================================
+   AUTHENTIC INSTAGRAM PROFILE CARD
+   ========================================================================== */
+
+.ig-card-wrap {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.ig-profile-card {
+  background: #ffffff;
+  border: 1px solid #dbdbdb;
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 12px 34px rgba(15, 23, 42, 0.06);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #262626;
+}
+
+.ig-header {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.ig-dp-ring {
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.ig-dp-ring:hover {
+  transform: scale(1.04);
+}
+
+.ig-dp {
+  width: 132px;
+  height: 132px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 15%;
+  display: block;
+  border: 4px solid #ffffff;
+}
+
+.ig-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.ig-top-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.ig-username {
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: #262626;
+  margin: 0;
+}
+
+.ig-btn-row {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.ig-btn {
+  padding: 0.42rem 1.05rem;
+  border-radius: 8px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.ig-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.ig-btn-follow {
+  background: #0095f6;
+  color: #ffffff;
+}
+
+.ig-btn-secondary {
+  background: #efefef;
+  color: #262626;
+}
+
+.ig-stats {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  font-size: 0.96rem;
+  color: #262626;
+}
+
+.ig-stats strong {
+  font-weight: 700;
+}
+
+.ig-bio-block strong {
+  display: block;
+  font-size: 0.94rem;
+  margin-bottom: 0.2rem;
+}
+
+.ig-bio-block p {
+  font-size: 0.9rem;
+  color: #3f3f46;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.ig-note {
+  margin-top: 1.25rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #efefef;
+  font-size: 0.78rem;
+  color: #737373;
+  text-align: center;
+}
+
+.ig-note code {
+  background: #f1f5f9;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  color: #0f172a;
+}
+
+@media (max-width: 640px) {
+  .ig-profile-card {
+    padding: 1.4rem;
+  }
+
+  .ig-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.25rem;
+  }
+
+  .ig-top-row {
+    justify-content: center;
+  }
+
+  .ig-stats {
+    justify-content: center;
+    gap: 1.35rem;
+  }
+
+  .ig-dp {
+    width: 112px;
+    height: 112px;
+  }
+}

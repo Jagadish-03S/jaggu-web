@@ -6,6 +6,30 @@ document.addEventListener("DOMContentLoaded", () => {
   const data = window.PORTFOLIO_DATA;
   if (!data) return;
 
+  // Populate Instagram Profile Card from js/data.js (no fake counts)
+  const ig = data.profile && data.profile.instagramProfile;
+  if (ig) {
+    const igAvatar = document.getElementById("ig-avatar");
+    const igUser = document.getElementById("ig-username");
+    const igName = document.getElementById("ig-display-name");
+    const igBio = document.getElementById("ig-bio");
+    const igPosts = document.getElementById("ig-posts");
+    const igFollowers = document.getElementById("ig-followers");
+    const igFollowing = document.getElementById("ig-following");
+    const igFollow = document.getElementById("ig-follow-btn");
+    const igView = document.getElementById("ig-view-btn");
+
+    if (igAvatar && ig.avatar) igAvatar.src = ig.avatar;
+    if (igUser && ig.username) igUser.textContent = ig.username;
+    if (igName && ig.displayName) igName.textContent = ig.displayName;
+    if (igBio && ig.bio) igBio.innerHTML = ig.bio.replace(/\n/g, "<br />");
+    if (igPosts) igPosts.textContent = ig.posts || "—";
+    if (igFollowers) igFollowers.textContent = ig.followers || "—";
+    if (igFollowing) igFollowing.textContent = ig.following || "—";
+    if (igFollow && ig.profileUrl) igFollow.href = ig.profileUrl;
+    if (igView && ig.profileUrl) igView.href = ig.profileUrl;
+  }
+
   // Footer year
   const yearEl = document.getElementById("current-year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();

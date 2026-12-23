@@ -19,6 +19,16 @@ window.PORTFOLIO_DATA = {
     githubApiUser: "Jagadish-03S",
     linkedin: "https://www.linkedin.com/in/jagadish-s-05070a36a",
     instagram: "https://www.instagram.com/jagadish03/",
+    instagramProfile: {
+      username: "jagadish03",
+      displayName: "Jagadish S",
+      profileUrl: "https://www.instagram.com/jagadish03/",
+      avatar: "assets/jagadish-portrait.jpg",
+      bio: "Computer Science Engineering Student | Software Developer\nLearn. Build. Innovate. Repeat.",
+      posts: "—",
+      followers: "—",
+      following: "—"
+    },
     x: "https://x.com/JagadishS527550",
     portfolioUrl: "https://jagadish-03s.github.io/"
   },
