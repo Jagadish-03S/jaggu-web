@@ -2700,3 +2700,213 @@ body {
     transition: none !important;
   }
 }
+
+
+/* ==========================================================================
+   CINEMATIC ROADMAP REVEAL THEME (DIFFERENT REVEAL PER SECTION)
+   ========================================================================== */
+
+/* Floating vertical roadmap progress rail (desktop) */
+.roadmap-rail {
+  position: fixed;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  z-index: 850;
+  pointer-events: auto;
+}
+
+.roadmap-rail::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  bottom: 8px;
+  left: 50%;
+  width: 2px;
+  transform: translateX(-50%);
+  background: rgba(15, 23, 42, 0.10);
+  border-radius: 2px;
+  z-index: -1;
+}
+
+.roadmap-rail-fill {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  width: 2px;
+  height: 0%;
+  transform: translateX(-50%);
+  background: var(--gradient-brand);
+  border-radius: 2px;
+  z-index: -1;
+  transition: height 0.2s linear;
+}
+
+.roadmap-node {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 2px solid rgba(15, 23, 42, 0.25);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+  text-decoration: none;
+}
+
+.roadmap-node::after {
+  content: attr(data-label);
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%) translateX(-6px);
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(15, 23, 42, 0.10);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.08);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-primary);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.22s ease, transform 0.22s ease;
+}
+
+.roadmap-node:hover::after,
+.roadmap-node.active::after {
+  opacity: 1;
+  transform: translateY(-50%) translateX(0);
+}
+
+.roadmap-node.passed {
+  background: var(--accent-blue);
+  border-color: var(--accent-blue);
+}
+
+.roadmap-node.active {
+  background: var(--accent-violet);
+  border-color: #ffffff;
+  transform: scale(1.38);
+  box-shadow: 0 0 0 4px rgba(109, 40, 217, 0.18), 0 0 14px rgba(109, 40, 217, 0.45);
+}
+
+/* Mobile roadmap pill bar (top-bottom compact, no clutter) */
+@media (max-width: 1180px) {
+  .roadmap-rail {
+    display: none;
+  }
+}
+
+/* Section milestone connector line on headings */
+main section[id]:not(#home) .section-header {
+  position: relative;
+  padding-left: 1.25rem;
+  border-left: 3px solid transparent;
+  border-image: var(--gradient-brand) 1;
+}
+
+/* Base transition for every roadmap reveal variant */
+.rm-anim {
+  opacity: 0;
+  transition:
+    opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    clip-path 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+/* 1. Slide Left (About photo, alternating left) */
+.rm-slide-left {
+  transform: translateX(-48px) scale(0.97);
+  filter: blur(4px);
+}
+
+/* 2. Slide Right (About text, alternating right) */
+.rm-slide-right {
+  transform: translateX(48px) scale(0.97);
+  filter: blur(4px);
+}
+
+/* 3. Pop & Zoom (Technical Skills) */
+.rm-pop-zoom {
+  transform: scale(0.84) translateY(20px);
+  filter: blur(3px);
+}
+
+/* 4. 3D Perspective Unfold (Featured Projects) */
+.rm-tilt-flip {
+  transform: perspective(1000px) rotateX(18deg) translateY(36px) scale(0.96);
+  transform-origin: center bottom;
+}
+
+/* 5. Smooth Upward Glide (All Projects) */
+.rm-glide-up {
+  transform: translateY(42px) scale(0.97);
+  filter: blur(3px);
+}
+
+/* 6. Horizontal Clip Wipe (Research & Innovation) */
+.rm-clip-wipe {
+  clip-path: inset(0 100% 0 0);
+  transform: translateX(-16px);
+}
+
+/* 7. Subtle 3D Swivel (Development Tools) */
+.rm-scale-rotate {
+  transform: perspective(900px) rotateY(-14deg) scale(0.92);
+}
+
+/* 8. Drop Settle (GitHub Activity) */
+.rm-drop-settle {
+  transform: translateY(-30px) scale(0.97);
+  filter: blur(3px);
+}
+
+/* 9. Dramatic Zoom Focus (Certifications) */
+.rm-zoom-blur {
+  transform: scale(1.08) translateY(18px);
+  filter: blur(8px);
+}
+
+/* 10. Curtain Unfold Up (Resume) */
+.rm-curtain-up {
+  clip-path: inset(100% 0 0 0);
+  transform: translateY(24px);
+}
+
+/* Revealed state resets EVERY variant smoothly */
+.rm-anim.rm-in {
+  opacity: 1 !important;
+  transform: none !important;
+  filter: blur(0) !important;
+  clip-path: inset(0 0 0 0) !important;
+}
+
+@media (max-width: 768px) {
+  .rm-slide-left  { transform: translateX(-24px); filter: none; }
+  .rm-slide-right { transform: translateX(24px);  filter: none; }
+  .rm-tilt-flip   { transform: translateY(26px) scale(0.97); }
+  .rm-scale-rotate { transform: scale(0.94) translateY(18px); }
+  .rm-zoom-blur   { transform: scale(1.04) translateY(14px); filter: none; }
+  .rm-drop-settle { transform: translateY(-18px); filter: none; }
+  .rm-pop-zoom    { transform: scale(0.92) translateY(14px); filter: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rm-anim {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    clip-path: none !important;
+    transition: none !important;
+  }
+  .roadmap-rail {
+    display: none;
+  }
+}
