@@ -2976,3 +2976,66 @@ body {
 .id-flip-inner .id-flip-back.glass-card::before {
   display: none;
 }
+
+
+/* ==========================================================================
+   CLEAN, SIMPLE, UNCONGESTED WHITE GRADIENT BACKGROUND
+   ========================================================================== */
+
+body {
+  background: linear-gradient(135deg, #ffffff 0%, #f6f9fd 50%, #f2f4fc 100%);
+  background-attachment: fixed;
+  background-size: 200% 200%;
+  animation: gentleGradientShift 22s ease-in-out infinite;
+}
+
+@keyframes gentleGradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.ambient-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(110px);
+  pointer-events: none;
+}
+
+.orb-sky {
+  width: 480px;
+  height: 480px;
+  top: -120px;
+  left: -100px;
+  background: rgba(186, 230, 253, 0.55);
+  animation: orbBreath 18s ease-in-out infinite alternate;
+}
+
+.orb-lavender {
+  width: 520px;
+  height: 520px;
+  bottom: -140px;
+  right: -120px;
+  background: rgba(221, 214, 254, 0.48);
+  animation: orbBreath 22s ease-in-out infinite alternate-reverse;
+}
+
+.orb-pearl {
+  width: 360px;
+  height: 360px;
+  top: 42%;
+  left: 55%;
+  background: rgba(224, 242, 254, 0.35);
+  animation: orbBreath 26s ease-in-out infinite alternate;
+}
+
+@keyframes orbBreath {
+  0%   { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(35px, -25px) scale(1.1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .ambient-orb {
+    animation: none !important;
+  }
+}
