@@ -3203,3 +3203,82 @@ body {
     height: 112px;
   }
 }
+
+
+/* ==========================================================================
+   AUTHENTIC GITHUB DARK-MODE CONTRIBUTION CALENDAR
+   ========================================================================== */
+
+.gh-github-dark {
+  background: #0d1117 !important;
+  border: 1px solid #30363d !important;
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+  color: #e6edf3;
+}
+
+.gh-github-dark:hover {
+  border-color: #484f58 !important;
+}
+
+.gh-github-dark .gh-contrib-header h3 {
+  color: #e6edf3;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.gh-github-dark .gh-contrib-note {
+  color: #8b949e;
+  font-size: 0.82rem;
+}
+
+.gh-heatmap-dark {
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 1rem 1.15rem 0.85rem;
+}
+
+.gh-heatmap-dark .gh-chart-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 0.55rem;
+}
+
+.gh-dark-chart-img {
+  width: 100%;
+  min-width: 680px;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+  filter: invert(0.945) hue-rotate(180deg) saturate(1.45) contrast(1.06);
+}
+
+.gh-heatmap-dark .gh-heatmap-footer {
+  border-top: 1px solid #21262d;
+  margin-top: 0.55rem;
+  padding-top: 0.65rem;
+  color: #8b949e;
+  font-size: 0.78rem;
+}
+
+.gh-heatmap-dark .gh-heatmap-link {
+  color: #8b949e;
+  text-decoration: none;
+}
+
+.gh-heatmap-dark .gh-heatmap-link:hover {
+  color: #58a6ff;
+  text-decoration: underline;
+}
+
+.gh-heatmap-dark .gh-legend {
+  color: #8b949e;
+}
+
+.gh-swatch.gh-d0 { background: #161b22; border-color: rgba(240, 246, 252, 0.08); }
+.gh-swatch.gh-d1 { background: #0e4429; }
+.gh-swatch.gh-d2 { background: #006d32; }
+.gh-swatch.gh-d3 { background: #26a641; }
+.gh-swatch.gh-d4 { background: #39d353; }
