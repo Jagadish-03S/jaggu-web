@@ -5,7 +5,7 @@
 
 (function initGitHubDashboard() {
   const USERNAME = (window.PORTFOLIO_DATA && window.PORTFOLIO_DATA.profile.githubApiUser) || "Jagadish-03S";
-  const CACHE_KEY = `jagadish_gh_cache_v2_${USERNAME}`;
+  const CACHE_KEY = `jagadish_gh_cache_v3_${USERNAME}`;
   const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
 
   const profileEl = document.getElementById("github-profile-card");

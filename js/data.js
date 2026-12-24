@@ -55,6 +55,8 @@ window.PORTFOLIO_DATA = {
         { name: "CSS3", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
         { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
         { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+        { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" },
+        { name: "Three.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" },
         { name: "Bootstrap", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" },
         { name: "EJS", icon: "" },
         { name: "Responsive Web", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/chrome/chrome-original.svg" }
@@ -66,6 +68,7 @@ window.PORTFOLIO_DATA = {
       items: [
         { name: "Node.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" },
         { name: "Express.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" },
+        { name: "FastAPI", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" },
         { name: "PHP", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" }
       ]
     },
@@ -683,6 +686,27 @@ window.PORTFOLIO_DATA = {
       githubUrl: "https://github.com/Jagadish-03S/Jagadish-03S.github.io",
       liveUrl: "https://jagadish-03s.github.io/",
       challenges: "Keeping load times fast and layouts responsive across devices."
+    },
+    {
+      id: "codevision",
+      title: "CodeVision – AI Software Intelligence Platform",
+      category: "AI & ML",
+      featured: true,
+      status: "In Progress",
+      shortDesc: "AI-powered software intelligence and codebase analysis platform with a Python/FastAPI backend, Next.js web app, and Tauri 2 desktop client.",
+      problem: "Understanding large codebases, architecture relationships, and project health manually takes significant time.",
+      solution: "Architected a monorepo platform featuring a shared FastAPI backend engine, an interactive Three.js 3D code graph landing page, a responsive 12-item dashboard shell, and a Tauri 2 Windows desktop scaffold.",
+      architecture: "Monorepo with apps/web (Next.js + Three.js), apps/desktop (Tauri 2), backend (Python FastAPI), packages/*, and Docker Compose infrastructure.",
+      features: [
+        "3D interactive code graph landing page with reduced-motion & 2D fallback",
+        "Responsive 12-item dashboard shell (Overview, Projects, AI Settings, Preferences)",
+        "FastAPI health & overview endpoints reporting real DB connectivity and metrics",
+        "Docker Compose & Tauri 2 desktop scaffolding"
+      ],
+      techStack: ["Python", "FastAPI", "Next.js", "Three.js", "Tauri 2", "Docker"],
+      githubUrl: "https://github.com/Jagadish-03S/CodeVision",
+      liveUrl: "",
+      challenges: "Designing a clean monorepo shared between a web app, desktop app, and Python intelligence backend."
     }
   ],
 
