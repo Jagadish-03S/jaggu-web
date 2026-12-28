@@ -5,7 +5,7 @@
 
 (function initGitHubDashboard() {
   const USERNAME = (window.PORTFOLIO_DATA && window.PORTFOLIO_DATA.profile.githubApiUser) || "Jagadish-03S";
-  const CACHE_KEY = `jagadish_gh_cache_v4_${USERNAME}`;
+  const CACHE_KEY = `jagadish_gh_cache_v5_${USERNAME}`;
   const CACHE_TTL_MS = 15 * 60 * 1000; // 15 minutes
 
   const profileEl = document.getElementById("github-profile-card");
@@ -233,7 +233,7 @@
   // Live Contribution Calendar (Exact count + authentic GitHub dark-mode heatmap)
   const contribHeadingEl = document.getElementById("gh-contrib-heading");
   const liveCalEl = document.getElementById("gh-live-calendar");
-  const CONTRIB_CACHE_KEY = `jagadish_gh_contrib_v1_${USERNAME}`;
+  const CONTRIB_CACHE_KEY = `jagadish_gh_contrib_v2_${USERNAME}`;
 
   function renderLiveCalendar(payload) {
     if (!liveCalEl || !payload || !Array.isArray(payload.contributions)) return;
