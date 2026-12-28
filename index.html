@@ -50,7 +50,6 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%230284c7'/><stop offset='100%25' stop-color='%236d28d9'/></linearGradient></defs><rect width='100' height='100' rx='22' fill='%23ffffff'/><rect x='4' y='4' width='92' height='92' rx='18' fill='none' stroke='url(%23g)' stroke-width='4'/><text x='50' y='66' font-family='sans-serif' font-size='48' font-weight='800' fill='url(%23g)' text-anchor='middle'>JS</text></svg>" />
 
   <link rel="stylesheet" href="css/styles.css?v=20261228" />
-  <link rel="stylesheet" href="css/cinematic.css?v=1" />
 </head>
 <body>
   <!-- New Year 2027 Celebration Confetti Canvas -->
@@ -64,6 +63,16 @@
       <button type="button" id="ny-celebrate-btn" class="ny-celebrate-btn">🎉 Celebrate</button>
     </div>
     <button type="button" id="ny-close-btn" class="ny-close-btn" aria-label="Close New Year banner">&times;</button>
+  </div>
+
+  <!-- Subtle Minimalist Floating Particles -->
+  <canvas id="bg-particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Soft Ambient Pearl Gradient Glows (Clean & Uncluttered) -->
+  <div class="floating-bg-shapes" aria-hidden="true">
+    <span class="ambient-orb orb-sky"></span>
+    <span class="ambient-orb orb-lavender"></span>
+    <span class="ambient-orb orb-pearl"></span>
   </div>
 
   <!-- Scroll Progress Bar -->
@@ -375,10 +384,10 @@
 
         <div class="gh-insights-grid">
           <div class="gh-insight-card glass-card">
-            <img src="https://github-readme-stats.vercel.app/api?username=Jagadish-03S&show_icons=true&hide_border=true&bg_color=0d111d&title_color=ffc46b&icon_color=4de3d1&text_color=f1f3f9&ring_color=ffc46b" alt="Jagadish-03S GitHub Statistics" loading="lazy" />
+            <img src="https://github-readme-stats.vercel.app/api?username=Jagadish-03S&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0284c7&icon_color=0891b2&text_color=0f172a&ring_color=0284c7" alt="Jagadish-03S GitHub Statistics" loading="lazy" />
           </div>
           <div class="gh-insight-card glass-card">
-            <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagadish-03S&layout=compact&hide_border=true&bg_color=0d111d&title_color=ffc46b&text_color=f1f3f9" alt="Jagadish-03S Most Used Languages" loading="lazy" />
+            <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jagadish-03S&layout=compact&hide_border=true&bg_color=ffffff&title_color=0284c7&text_color=0f172a" alt="Jagadish-03S Most Used Languages" loading="lazy" />
           </div>
         </div>
 
@@ -697,10 +706,12 @@
 
   <!-- Scripts -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
   <script src="js/data.js?v=20261228" defer></script>
+  <script src="js/bg-particles.js?v=20261223m" defer></script>
   <script src="js/github.js?v=20261228" defer></script>
   <script src="js/newyear.js?v=20261228" defer></script>
   <script src="js/main.js?v=20261223m" defer></script>
-  <script src="js/cinematic.js?v=1" defer></script>
 </body>
 </html>
