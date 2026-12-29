@@ -18,9 +18,9 @@
   --accent-cyan: #0891b2;
 
   --gradient-brand: linear-gradient(135deg, #0284c7 0%, #6d28d9 100%);
-  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
-  --font-body: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-  --font-mono: "Fira Code", monospace;
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-body: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
 
   --radius-sm: 8px;
   --radius-md: 14px;
@@ -3453,4 +3453,42 @@ body {
   .ny-banner {
     animation: none !important;
   }
+}
+
+
+/* ==========================================================================
+   TYPOGRAPHY UPGRADE (SPACE GROTESK + MANROPE + JETBRAINS MONO)
+   ========================================================================== */
+
+body {
+  font-family: var(--font-body);
+  letter-spacing: -0.005em;
+}
+
+h1, h2, h3, h4,
+.hero-title,
+.section-title,
+.brand-text,
+.project-card h3,
+.skill-category-card h3,
+.hackathon-card h3,
+.research-card h3,
+.vcard-center h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.section-kicker,
+.hero-role,
+.tech-tag,
+.project-category,
+.hackathon-badge,
+.edu-badge,
+.ny-countdown,
+code {
+  font-family: var(--font-mono);
+}
+
+.ig-profile-card {
+  font-family: var(--font-body);
 }
